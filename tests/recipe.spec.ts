@@ -13,6 +13,7 @@ const RECIPES = [
   { path: '/en/vinna-klobasa/', title: 'Czech Wine Sausage', ingredients: 15, sections: 4 },
   { path: '/en/kakaovy-tvarohovy-krem/', title: 'Cocoa Quark Cream', ingredients: 5, sections: 3 },
   { path: '/en/mrkvovy-dort/', title: 'Carrot Cake', ingredients: 19, sections: 5 },
+  { path: '/en/cokoladova-granola/', title: 'Chocolate Granola', ingredients: 14, sections: 4 },
 ];
 
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
