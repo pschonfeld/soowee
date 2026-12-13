@@ -1,11 +1,9 @@
 ---
 title: Chilli con carne
-description: Texaské chilli tak, jak se vaří v Texasu, bez fazolí a bez rajčatové omáčky. Kostky hovězí plece se pomalu dusí v omáčce z opečených sušených papriček ancho a guajillo a na konci ji zahustí kukuřičná masa harina. Počítejte s necelými čtyřmi hodinami, z toho skoro tři se chilli dusí samo.
+description: Chilli tak, jak se vaří v Texasu, bez fazolí a bez rajčatové omáčky. Kostky hovězí plece se pomalu dusí v omáčce z opečených sušených papriček ancho a guajillo a na konci ji zahustí kukuřičná masa harina. Počítejte s necelými čtyřmi hodinami, z toho skoro tři se chilli dusí samo.
 cuisine: Texaská
-# Zatím bez fotky, viz report. Než soubor přejde do src/content/recipes/cs/, doplňte:
-# image: ../../../assets/recipes/chilli-con-carne.jpg
-# imageAlt: ...
-# imageCredit: { author: "...", license: "...", url: "..." }
+image: ../../../assets/recipes/chilli-con-carne.jpg
+imageAlt: Ilustrace mísy chilli con carne shora, s kostkami hovězího v tmavě červené omáčce, lžící zakysané smetany a lístky koriandru, vedle miska rýže, měsíčky limetky a sušené papričky
 yield:
   servings: 6
 time:

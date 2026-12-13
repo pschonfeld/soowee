@@ -2,10 +2,8 @@
 title: Chilli con Carne
 description: Texas chili the way Texans make it, with no beans and no tomato sauce. Cubes of beef chuck simmer slowly in a sauce of toasted dried ancho and guajillo chiles, thickened at the end with masa harina. Plan for just under four hours, nearly three of them hands-off.
 cuisine: Texan
-# No photo yet, see the report. Before this file moves to src/content/recipes/en/, add:
-# image: ../../../assets/recipes/chilli-con-carne.jpg
-# imageAlt: ...
-# imageCredit: { author: "...", license: "...", url: "..." }
+image: ../../../assets/recipes/chilli-con-carne.jpg
+imageAlt: Illustration of a bowl of chilli con carne seen from above, with cubes of beef in a deep red sauce, a spoonful of sour cream and coriander leaves, beside a bowl of rice, lime wedges and dried chiles
 yield:
   servings: 6
 time:
