@@ -14,6 +14,8 @@ const RECIPES = [
   { path: '/en/kakaovy-tvarohovy-krem/', title: 'Cocoa Quark Cream', ingredients: 5, sections: 3 },
   { path: '/en/mrkvovy-dort/', title: 'Carrot Cake', ingredients: 19, sections: 5 },
   { path: '/en/cokoladova-granola/', title: 'Chocolate Granola', ingredients: 14, sections: 4 },
+  { path: '/en/bir-base-gravy/', title: 'BIR Base Gravy', ingredients: 21, sections: 5 },
+  { path: '/en/butter-chicken/', title: 'Butter Chicken', ingredients: 24, sections: 7 },
 ];
 
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];

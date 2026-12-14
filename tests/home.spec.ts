@@ -2,7 +2,9 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
 const RECIPES = [
+  { slug: 'bir-base-gravy', title: 'BIR Base Gravy' },
   { slug: 'bolognese-sauce', title: 'Bolognese Sauce' },
+  { slug: 'butter-chicken', title: 'Butter Chicken' },
   { slug: 'mrkvovy-dort', title: 'Carrot Cake' },
   { slug: 'cokoladova-granola', title: 'Chocolate Granola' },
   { slug: 'kakaovy-tvarohovy-krem', title: 'Cocoa Quark Cream' },
@@ -177,7 +179,7 @@ test('the first visible row has no separator, also while searching', async ({ pa
   test.skip(page.viewportSize()!.width >= 768, 'Wider screens use cards separated by space, not lines');
   const separator = (slug: string) =>
     page.locator(`.item[data-slug="${slug}"] > a`).evaluate((a) => getComputedStyle(a, '::before').content);
-  expect(await separator('bolognese-sauce')).toBe('none');
+  expect(await separator('bir-base-gravy')).toBe('none');
   expect(await separator('fish-and-chips')).not.toBe('none');
   await search(page).fill('tiramisu');
   await expect.poll(() => visibleTitles(page)).toEqual(['Tiramisu']);
