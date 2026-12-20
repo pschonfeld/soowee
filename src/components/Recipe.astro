@@ -106,6 +106,9 @@ const renderContext: RenderContext = {
 };
 const inline = (text: string) => renderInline(text, renderContext);
 
+// Printed under the recipe so a paper copy leads back to the page; needs the production origin like imageUrl.
+const printUrl = Astro.site && new URL(Astro.url.pathname, Astro.site).href;
+
 // Absolute URL for JSON-LD needs the production origin (`site`); without it the image is left out.
 const imageUrl = Astro.site && new URL(r.image.src, Astro.site).href;
 
@@ -143,6 +146,9 @@ const icons = {
   heat: 'M9 2.200a1.800 1.800 0 0 0-1.800 1.800v6.200a3.300 3.300 0 1 0 3.600 0V4A1.800 1.800 0 0 0 9 2.200ZM9 7.200v5.600',
   bulb: 'M9 1.800a5 5 0 0 0-3 9c.5.400.800 1 .800 1.600v.4h4.400v-.4c0-.6.300-1.200.800-1.600a5 5 0 0 0-3-9ZM7.200 15.600h3.600',
   pause: 'M6.500 4.5v9M11.5 4.5v9',
+  // Three dots: zero-length strokes drawn round by the stroke caps (.more .icon thickens them).
+  more: 'M4.250 9h.01M9 9h.01M13.750 9h.01',
+  print: 'M5.200 6.400V2.600h7.600v3.800M5.200 13H3.600a1 1 0 0 1-1-1V7.400a1 1 0 0 1 1-1h10.800a1 1 0 0 1 1 1V12a1 1 0 0 1-1 1h-1.600M5.200 10.600h7.600v4.800H5.200Z',
   play: 'M6.300 4.300 13.200 9 6.300 13.700Z',
 };
 ---
@@ -170,6 +176,15 @@ const icons = {
           <a class="btn btn--round btn--scrim back" href={localePath(locale, '/')} aria-label={t.allRecipes}>
             <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d={icons.back} /></svg>
           </a>
+          <button type="button" class="btn btn--round btn--scrim more" popovertarget="recipe-menu" aria-label={t.moreOptions}>
+            <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d={icons.more} /></svg>
+          </button>
+          <div class="menu" id="recipe-menu" popover>
+            <button type="button" class="btn btn--capsule btn--plain menu__item" data-print>
+              {t.print}
+              <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d={icons.print} /></svg>
+            </button>
+          </div>
           <!-- The photo continues past its edge as a mirrored, blurred copy (background extension). -->
           <div class="hero__backdrop" aria-hidden="true">
             <div></div>
@@ -388,6 +403,7 @@ const icons = {
             }
           </div>
         </div>
+        {printUrl && <p class="print-url">soowee · {printUrl}</p>}
       </article>
     </main>
 

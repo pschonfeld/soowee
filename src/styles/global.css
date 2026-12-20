@@ -681,3 +681,46 @@ a {
     rotate: none !important;
   }
 }
+
+/* Print, every page: black on white whatever the theme, no site chrome. Paper is not a screen: one text size
+   (9.5pt, which every rem token scales from: steps print at 10pt, as in a cookbook), no fills a mono laser would turn to grey. The recipe page's own print
+   layout is at the end of recipe.css. */
+@media print {
+  /* Doubled :root: beats the dark palette for Safari before 17.5 (:root:not([data-theme='light']), above). */
+  :root:root,
+  :root:root[data-theme] {
+    color-scheme: light;
+    font-size: 9.5pt;
+    --bg: #fff;
+    --card: transparent;
+    --text: #000;
+    --text-secondary: #333;
+    --separator: #999;
+    --duration-fg: #000;
+    --duration-bg: transparent;
+  }
+
+  body {
+    -webkit-font-smoothing: auto;
+  }
+
+  .skip,
+  .footer,
+  .btn,
+  [popover] {
+    display: none !important;
+  }
+
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+}
+

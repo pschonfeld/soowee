@@ -84,6 +84,11 @@ test('recipe page and cook mode: every control follows the button system', async
   await page.goto('/en/lasagna/');
   check(await controls(page));
 
+  await page.getByRole('button', { name: 'More options' }).click();
+  await expect(page.getByRole('button', { name: 'Print' })).toBeVisible();
+  check(await controls(page));
+  await page.keyboard.press('Escape');
+
   await page.getByRole('button', { name: 'Cook', exact: true }).click();
   check(await controls(page));
 });

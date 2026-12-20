@@ -575,6 +575,9 @@ test.describe('interactions', () => {
     await page.keyboard.press('Tab');
     await expect(page.getByRole('link', { name: 'All recipes' })).toBeFocused();
     await page.keyboard.press('Tab');
+    await expect(page.getByRole('button', { name: 'More options' })).toBeFocused();
+    // The closed menu is skipped: Tab goes on to the page, not into the popover.
+    await page.keyboard.press('Tab');
     await expect(page.locator('a.story')).toBeFocused();
     await page.keyboard.press('Tab');
     await expect(page.getByRole('button', { name: 'Cook', exact: true })).toBeFocused();
