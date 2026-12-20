@@ -102,6 +102,18 @@ $('[data-share]')!.addEventListener('click', async () => {
   }
 });
 
+/* ── More menu: Print ── */
+// The menu is a popover (opened by its button's popovertarget, closed by Escape or a tap outside). It is closed
+// before the print dialog opens; the print stylesheet (recipe.css) hides it and every other control anyway, so
+// ⌘P / Ctrl+P prints the same page as this button.
+const menu = $('#recipe-menu')!;
+$('[data-print]')!.addEventListener('click', () => {
+  menu.hidePopover();
+  print();
+});
+// No Popover API (Safari before 17): the CSS hides the menu, and More, whose one item is Print, prints directly.
+if (!('popover' in HTMLElement.prototype)) $('.more')!.addEventListener('click', () => print());
+
 /* ── Cook mode ── */
 const cook = $<HTMLDialogElement>('#cook')!;
 const cookOpen = $('[data-cook-open]')!;
