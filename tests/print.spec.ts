@@ -97,6 +97,13 @@ test('on paper each part of the method hangs its title from its first line, whic
   expect(await reset('.directions__steps')).toEqual(['none']);
 });
 
+test('every printed page is named and numbered at the foot', async ({ page }) => {
+  await page.goto('/fish-and-chips/');
+  const styles = await page.locator('head style').evaluateAll((els) => els.map((el) => el.textContent));
+  const foot = styles.find((css) => css?.includes('@bottom-right{content'));
+  expect(foot).toContain('content:"Fish & Chips · " counter(page) " / " counter(pages)');
+});
+
 test.describe('pages per recipe', () => {
   // page.pdf() is Chromium only; one desktop project is enough, the layout does not depend on the window.
   test.skip(({ browserName, isMobile }) => browserName !== 'chromium' || isMobile, 'PDF needs desktop Chromium');

@@ -106,6 +106,10 @@ const renderContext: RenderContext = {
 };
 const inline = (text: string) => renderInline(text, renderContext);
 
+// The foot of every printed page: "Lasagne · 2 / 3" (its look: @page in recipe.css). The title goes into a CSS string
+// inside a style element, so the characters that could end either are escaped.
+const cssTitle = r.title.replace(/["\\<]/g, (c) => `\\${c.charCodeAt(0).toString(16)} `);
+const pageFoot = `@media print{@page{@bottom-right{content:"${cssTitle} · " counter(page) " / " counter(pages)}}}`;
 // Printed under the recipe so a paper copy leads back to the page; needs the production origin like imageUrl.
 const printUrl = Astro.site && new URL(Astro.url.pathname, Astro.site).href;
 
@@ -162,6 +166,7 @@ const icons = {
   skip={{ href: '#recipe', label: t.skipToRecipe }}
   translation={localePath(other, `/${entry.id}/`)}
 >
+    <style slot="head" is:inline set:html={pageFoot} />
     <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
 
     <main>
