@@ -1,6 +1,6 @@
 ---
 title: Čokoládová granola
-description: Křupavá čokoládová granola s velkými hrudkami, lískovými ořechy a kokosem, postavená na složení granol Šufan a Vilgain, tedy bez vajec a bez přidaného oleje. Hrudky drží rýžový sirup s medem, gel z chia a lněného semínka a rozpuštěná kakaová hmota. Upečený plát nechte aspoň hodinu vychladnout, teprve potom ho nalámejte.
+description: Křupavá granola s lískovými ořechy, kokosem a hořkou čokoládou vychází ze složení granol Šufan a Vilgain. Velké hrudky drží pohromadě díky rýžovému sirupu s medem, nabobtnalým semínkům chia a lnu a rozpuštěné kakaové hmotě. Obejdete se bez vajec i přidaného oleje, jen nechte upečený plát před nalámáním alespoň hodinu vychladnout.
 featured: false
 image: ../../../assets/recipes/cokoladova-granola.jpg
 imageAlt: Čokoládová granola s lískovými ořechy na bílém jogurtu s malinami
@@ -36,38 +36,38 @@ equipment:
   - Rendlík
   - { name: Plech, note: "cca 30 × 40 cm" }
   - Pečicí papír
-  - { name: Sklenice, note: s plochým dnem na natlačení }
+  - { name: Sklenice, note: s plochým dnem na upěchování granoly }
 directions:
   - title: Připravte gel a suchou směs
-    heat: Předehřejte troubu na **150 °C**, horní a spodní ohřev, rošt doprostřed.
+    heat: Rošt zasuňte doprostřed trouby. Troubu předehřejte na **150 °C** s horním a dolním ohřevem.
     steps:
       - V misce promíchejte {15 g chia semínek}, {15 g lněného semínka} a {60 ml vody}. Nechte {soak:10m} nabobtnat, až vznikne hustý lepivý gel.
-      - V mixéru rozmixujte {50 g ovesných vloček} na hrubou mouku.
-      - Nahrubo nasekejte {150 g lískových ořechů}. Část nechte v půlkách, větší kusy dělají větší hrudky.
+      - Rozmixujte {50 g ovesných vloček} na hrubou mouku.
+      - Nasekejte nahrubo {150 g lískových ořechů}. Několik jich nechte jen rozpůlených, v granole se tak vytvoří větší hrudky.
       - Ve velké míse promíchejte ovesnou mouku, {200 g ovesných vloček}, nasekané ořechy, {40 g strouhaného kokosu}, {30 g kokosových chipsů}, {40 g slunečnicových semínek}, {15 g kakaa} a {0.5 tsp soli}.
   - title: Uvařte sirup a směs spojte
     steps:
-      - V rendlíku na mírném až středním ohni zahřejte {100 g medu} a {100 g rýžového sirupu}, až začnou po celé hladině bublat. Nechte bublat {timer:1m}.
-      - Rendlík odstavte a vmíchejte do něj {40 g kakaové hmoty} nalámané na kousky. Míchejte dohladka, až se úplně rozpustí.
-      - Horký sirup nalijte na suchou směs, přidejte gel a stěrkou důkladně promíchejte. Každá vločka má být lesklá a tmavá a stlačená hrst směsi má držet pohromadě.
-      - tip: Rýžový sirup tuhne po vychladnutí tvrdě a skelně, proto je hlavním lepidlem hrudek. Samotný med nebo javorový sirup dají měkčí a drobivější hrudky.
+      - V rendlíku na mírném až středním ohni zahřívejte {100 g medu} a {100 g rýžového sirupu}. Jakmile se po celé hladině tvoří bubliny, vařte ještě {timer:1m}.
+      - Rendlík odstavte. Do horkého sirupu nalámejte {40 g kakaové hmoty} a míchejte, až se úplně rozpustí.
+      - Suchou směs přelijte horkým sirupem, přidejte nabobtnalá semínka a vše důkladně promíchejte stěrkou. Vločky by měly být rovnoměrně obalené, tmavé a lesklé. Když trochu směsi stisknete v dlani, měla by držet pohromadě.
+      - tip: Rýžový sirup po vychladnutí ztvrdne a spojí vločky do křupavých hrudek. Se samotným medem nebo javorovým sirupem budou měkčí a snáz se rozdrobí.
   - title: Upečte plát
     steps:
-      - Plech vyložte pečicím papírem a směs na něm rozprostřete do obdélníku silného cca 1,5 cm. Dnem sklenice ji pevně natlačte, aby v ní nezůstaly mezery.
-      - Pečte {bake:40-45m} a nemíchejte. V polovině pečení jen otočte plech. Hotová granola má suché a na dotek pevné okraje, povrch už není lepkavý a voní praženými ořechy. Uprostřed bude ještě měkká.
-      - tip: Kakao skryje zhnědnutí, takže se řiďte okraji a vůní. Když okraje začnou vonět spáleně, je trouba příliš horká.
-      - Troubu vypněte a granolu v ní nechte s pootevřenými dvířky ještě {dry:15m}.
-  - title: Nechte vychladnout a nalámejte
+      - Plech vyložte pečicím papírem. Směs na něm rozprostřete do obdélníku ve vrstvě silné cca 1,5 cm. Dnem sklenice ji důkladně upěchujte, aby v ní nezůstaly mezery.
+      - Pečte {bake:40-45m}. Granolu nemíchejte, jen v polovině pečení otočte plech. Hotová granola voní po pražených oříšcích, má pevné, suché okraje a na povrchu už nelepí. Uprostřed bude ještě měkká.
+      - tip: Kvůli kakau na granole těžko poznáte, kdy začíná hnědnout. Řiďte se proto vůní a kontrolujte okraje. Pokud se připalují, je trouba příliš horká.
+      - Vypněte troubu, pootevřete dvířka a nechte granolu ještě {dry:15m} doschnout.
+  - title: Nechte granolu vychladnout a nalámejte ji
     steps:
-      - Plech vyndejte a nechte granolu na něm {cool:1h} úplně vychladnout. Během chladnutí na ni nesahejte.
-      - tip: Za tepla je cukr v sirupu ještě měkký. Granola zkřupne a hrudky ztvrdnou až po úplném vychladnutí, předčasným lámáním se rozpadne na drť.
-      - Vychladlý plát rozlamte rukama na kusy velké jako vlašský ořech. Nasekejte {80 g hořké čokolády} a vmíchejte ji do granoly.
+      - Plech vyndejte z trouby a granolu na něm nechte {cool:1h} úplně vychladnout. Do té doby s ní nehýbejte.
+      - tip: Sirup ztuhne a granola začne křupat až po vychladnutí. Kdybyste plát lámali ještě teplý, rozpadl by se na drobky.
+      - Vychladlý plát nalámejte rukama na kousky velké jako vlašský ořech. Nasekejte {80 g hořké čokolády} a vmíchejte ji do granoly.
 ---
 
 ## Poznámky šéfkuchaře
 
 - **Skladování:** V uzavřené dóze při pokojové teplotě vydrží cca 3 týdny. Ve vlhku měkne, proto ji nedávejte do lednice.
-- **Obměny:** Javorový sirup místo medu a rýžového sirupu odpovídá složení Vilgainu, hrudky jsou ale měkčí a menší. S ovesnými vločkami s označením bez lepku bude granola bezlepková. Kakaovou hmotu můžete nahradit stejným množstvím hořké čokolády 85 %, granola bude o něco sladší.
+- **Obměny:** Místo medu a rýžového sirupu můžete po vzoru Vilgainu použít javorový sirup. Hrudky budou menší a měkčí. Na bezlepkovou verzi zvolte ovesné vločky s označením „bez lepku“. Kakaovou hmotu můžete nahradit stejným množstvím hořké čokolády s 85 % kakaa. Granola pak bude o něco sladší.
 - **Podávání:** S bílým jogurtem, skyrem nebo studeným mlékem, případně s čerstvými malinami.
 
 ## Alergeny

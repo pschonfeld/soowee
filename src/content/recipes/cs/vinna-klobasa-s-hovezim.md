@@ -1,11 +1,11 @@
 ---
 title: Vinná klobása s hovězím
-description: Vinná klobása z tučného bůčku, vepřové a hovězí plece, bílého vína a jemného koření. Hovězí jí dá výraznější masovou chuť a pevnou vazbu, takže se obejde bez vajec a smetany.
+description: K tučnému bůčku a vepřové pleci patří v téhle verzi vinné klobásy i hovězí plec, bílé víno a jemné koření. Hovězí zvýrazní chuť masa a pomůže směs spojit i bez vajec a smetany.
 featured: false
 cuisine: Česká
 byline: Vlastní recept inspirovaný řeznictvím Naše maso
 image: ../../../assets/recipes/vinna-klobasa-s-hovezim.jpg
-imageAlt: Ilustrace opečené vinné klobásy stočené do šneka na bílém talíři, vedle hořčice a krajíce chleba
+imageAlt: Na bílém talíři je opečená vinná klobása stočená do šneka. Vedle ní je hořčice a několik krajíců chleba.
 yield:
   servings: 6
 time:
@@ -39,41 +39,41 @@ equipment:
 directions:
   - title: Připravte maso a rohlíky
     steps:
-      - "Z bůčku odstraňte kůži, kosti a chrupavky, z plece větší blány a šlachy. Odvažte {350 g vepřového bůčku}, {60 g vepřové plece} a {240 g hovězí kulaté plece}, každé zvlášť nakrájejte na kostky vhodné do mlýnku."
+      - Z bůčku odstraňte kůži, kosti a chrupavky. Z obou plecí odřízněte větší blány a šlachy. Odvažte {350 g vepřového bůčku}, {60 g vepřové plece} a {240 g hovězí kulaté plece}. Každý druh masa nakrájejte zvlášť na kostky, které se vejdou do mlýnku.
       - "Maso, kovové části mlýnku i mísu robota důkladně vychlaďte. Maso má mít před mletím 0–4 °C."
-      - "{80 g bílých rohlíků} nakrájejte na menší kostky, zalijte {100 g plnotučného mléka} přímo z lednice a nechte je rovnoměrně nasáknout."
+      - Nakrájejte {80 g bílých rohlíků} na menší kostky a zalijte je {100 g plnotučného mléka} přímo z lednice. Nechte rohlíky rovnoměrně nasáknout.
   - title: Umelte maso
     steps:
-      - "Hovězí a vepřovou plec umelte přes nejjemnější mřížku, kterou k mlýnku máte. S nástavcem na KitchenAidu melte na rychlost 4."
+      - Hovězí i vepřovou plec umelte přes nejjemnější mřížku. Pokud používáte mlýnek k robotu KitchenAid, nastavte rychlost 4.
       - "Bůček umelte zvlášť přes střední mřížku. Chcete-li jemnější klobásu, umelte ho ještě jednou najemno."
-      - tip: "Na tučnosti bůčku nešetřete. Z příliš libového vyjde klobása suchá."
-      - "Bůček i plec nechte v chladu, každé ve vlastní nádobě, dokud je nebudete potřebovat."
+      - tip: Vyberte dobře prorostlý bůček. Z příliš libového masa by byla klobása suchá.
+      - Umletý bůček a směs obou plecí uložte odděleně do lednice. Vyndejte je, až je budete potřebovat.
   - title: Vypracujte masovou spojku
     steps:
       - "Do vychlazené mísy robota dejte umletou hovězí a vepřovou plec, osolte je {15 g soli} a přilijte {30 g ledové vody}."
-      - "Plochou metlou na rychlost 1–2 vypracujte jemnou, lepivou a soudržnou směs. Hotová spojka se mírně leskne, lepí se na prsty, a když je oddálíte, táhne krátká vlákna."
-      - tip: "Na spojce stojí struktura celé klobásy. Díky ní směs udrží tuk i tekutiny bez vajec, proto víno přidávejte až po ní."
+      - Nasaďte plochou metlu a na rychlost 1–2 míchejte, až se maso spojí v jemnou lepivou směs. Hotovou spojku poznáte podle mírného lesku. Když trochu směsi stisknete mezi prsty a prsty od sebe odtáhnete, vytvoří se mezi nimi krátká vlákna.
+      - tip: Dobře vypracovaná spojka udrží ve směsi tuk i tekutinu, takže nepotřebujete vejce. S vínem počkejte, až bude spojka hotová.
   - title: Dokončete směs
     steps:
       - "Do spojky postupně zapracujte umletý bůček a namočené rohlíky. Přidejte {1 g černého pepře}, {1 g muškátového květu}, {0.2 g muškátového oříšku}, {0.2 g hřebíčku} a {citronovou kůru|citronová kůra}."
-      - "Po částech přilévejte {80 g bílého vína}, dobře vychlazeného."
-      - "Podle konzistence přidejte až {40 g ledové vody}. Směs má být jemná, pružná, soudržná a dost měkká na plnění. Nesmí z ní vytékat tekutina."
-      - tip: "Směs udržujte ideálně na 4–8 °C. Při 8–10 °C práci dokončete, při 10–12 °C ji přerušte a směs znovu vychlaďte. Nad 12 °C hrozí, že se tuk a tekutiny oddělí."
-      - "Na pánvi propečte malou placičku a ochutnejte ji. Podle potřeby směs dokořeňte, hřebíčku přidejte nejvýš {0.1 g hřebíčku}."
+      - Po troškách přilévejte {80 g dobře vychlazeného bílého vína|bílého vína}.
+      - Podle potřeby přilijte až {40 g ledové vody}. Směs má být jemná a pružná, držet pohromadě a přitom být dost měkká, aby šla dobře plnit do střívek. Neměla by z ní vytékat tekutina.
+      - tip: Ideální teplota směsi je 4–8 °C. Při 8–10 °C už míchání dokončete. Jakmile teplota dosáhne 10–12 °C, práci přerušte a směs znovu vychlaďte. Nad 12 °C se může začít oddělovat tuk a tekutina.
+      - Z trochy směsi vytvarujte placičku, na pánvi ji důkladně propečte a ochutnejte. Podle chuti směs dokořeňte. Navíc přidejte nejvýš {0.1 g hřebíčku}.
       - tip: "Hřebíček dávkujte opatrně, snadno přebije ostatní chutě."
   - title: Naplňte střívka
     steps:
-      - "{Skopová střívka} připravte podle pokynů výrobce, propláchněte je a navlékněte na užší plnicí hubici. Na začátku nechte 8–10 cm volných."
+      - Připravte {skopová střívka} podle pokynů výrobce. Propláchněte je a navlékněte na užší hubici plničky. Na začátku nechte 8–10 cm střívka volných.
       - "Vytlačte ze střívka vzduch a začátek zavažte."
-      - "Plňte rovnoměrně a s mírnou vůlí. Na konci nechte několik centimetrů střívka volných a zavažte ho."
-      - tip: "Přeplněné střívko při pečení praskne."
+      - Střívko plňte rovnoměrně a nechte ho trochu volnější. Na konci ponechte několik centimetrů prázdných a střívko zavažte.
+      - tip: Příliš naplněné střívko může při pečení prasknout.
       - "Klobásu volně stočte do šneků a uložte do chladu."
   - title: Upečte klobásy
-    heat: Troubu předehřejte na **150 °C**, horní a spodní ohřev bez horkovzduchu.
+    heat: Troubu předehřejte na **150 °C** s horním a dolním ohřevem bez ventilátoru.
     steps:
-      - "Klobásy pečte cca {bake:30m}, v polovině je opatrně otočte. Uprostřed mají mít alespoň 75 °C po dobu 30 sekund. Čas je orientační, řiďte se teploměrem."
+      - Pečte cca {bake:30m}. V polovině pečení klobásy opatrně obraťte. Čas berte jako orientační a řiďte se teploměrem. Teplota uprostřed klobásy musí po dobu 30 sekund dosahovat alespoň 75 °C.
       - "Hotové klobásy nechte {cool:3m} odpočinout."
-      - "Chcete-li výraznější kůrku, opečte je na pánvi s trochou {vepřového sádla|vepřové sádlo} na středním až středně silném ohni, celkem {timer:4-6m}."
+      - Pro výraznější kůrku klobásy ještě opečte na troše {vepřového sádla|vepřové sádlo}. Na středním až středně silném ohni to potrvá celkem {timer:4-6m}.
 ---
 
 ## Poznámky šéfkuchaře

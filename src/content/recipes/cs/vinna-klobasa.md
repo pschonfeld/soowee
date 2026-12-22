@@ -1,11 +1,11 @@
 ---
 title: Vinná klobása
-description: Vine se a patří do ní víno. Nejen o Vánocích patří na stůl vinná klobása – česká, zatočená verze klobásy bavorské. Voní po muškátovém květu, hřebíčku a citronové kůře a můžete ji vařit, péct i grilovat.
+description: Vinná klobása voní po bílém víně, muškátovém květu, hřebíčku a citronové kůře. Tahle česká příbuzná bavorské klobásy se tradičně stáčí do šneka. Chutná i mimo Vánoce a můžete ji péct, vařit nebo grilovat.
 featured: false
 cuisine: Česká
 byline: Upraveno podle Romana Vaňka
 image: ../../../assets/recipes/vinna-klobasa.webp
-imageAlt: Opečená vinná klobása stočená do šneka na bílém talíři s krajíci chleba a hořčicí, který drží člověk v černé zástěře
+imageAlt: Člověk v černé zástěře drží bílý talíř s opečenou vinnou klobásou stočenou do šneka, chlebem a hořčicí.
 yield:
   servings: 6
 time:
@@ -41,48 +41,48 @@ equipment:
 directions:
   - title: Umelte maso
     steps:
-      - "Mléko, smetanu, víno a vejce dejte vychladit do lednice, dokud je nebudete potřebovat. {2 rohlíky} natrhejte na menší kousky, zalijte je {100 ml plnotučného mléka} a nechte {chill:1h} nasáknout v lednici."
-      - "Mezitím opláchněte {skopová střívka} pod tekoucí vodou od soli a namočte je na 30 minut do vlažné vody. Pak je až do plnění nechte ve studené vodě v lednici. Ve vodě mají být celkem aspoň 2 hodiny."
-      - "{200 g vepřové plece} a {450 g vepřového boku} nakrájejte zvlášť na kostky 2–3 cm a odstraňte šlachy. Na posledních 30 minut namáčení rohlíků dejte kostky do mrazáku, rozložené v jedné vrstvě na talíři nebo v ploché misce. Přidejte k nim tělo mlýnku, šnek, nůž a mřížku. Nádobu a nůž sekáčku, mísu a stěrku nebo mísu robota a plochou metlu dejte zatím do lednice. Kostky mají na okrajích ztuhnout."
-      - "Plec umelte jemnou mřížkou rovnou do nádoby sekáčku, bok potom do vychlazené mísy. Tuk by měl z mlýnku vycházet ve zřetelných bílých zrnkách, ne rozmazaný."
-      - tip: "Jakmile se tuk začne roztírat do šedé pasty nebo mlýnek skřípe, přestaňte a vše na 15 minut vychlaďte. Rozehřátý tuk už směs nespojí a klobása pak bývá drobivá a mastná."
-      - "Namočené rohlíky rozmačkejte vidličkou i se zbylým mlékem na hladkou kaši. Kaši a obě nádoby s masem dejte na {chill:30m} do lednice."
+      - Mléko, smetanu, víno a vejce nechte až do použití v lednici. Natrhejte {2 rohlíky} na menší kousky, zalijte je {100 ml plnotučného mléka} a dejte na {chill:1h} do lednice, aby nasákly mlékem.
+      - Mezitím opláchněte {skopová střívka} pod tekoucí vodou, abyste je zbavili soli. Střívka namočte na 30 minut do vlažné vody. Pak je přendejte do studené vody a nechte v lednici až do plnění. Celkem by měla být ve vodě alespoň 2 hodiny.
+      - Z {200 g vepřové plece} a {450 g vepřového boku} odstraňte šlachy. Každý kus masa nakrájejte zvlášť na kostky velké 2–3 cm. Rozložte je v jedné vrstvě na talíř nebo do mělké mísy. Na posledních 30 minut namáčení rohlíků dejte maso do mrazáku spolu s tělem mlýnku, šnekem, nožem a mřížkou. Kostky masa by měly po okrajích ztuhnout. Nádobu a nůž sekáčku, mísu a stěrku nebo mísu robota a plochou metlu vychlaďte v lednici.
+      - Přes jemnou mřížku umelte nejprve plec přímo do nádoby sekáčku a pak bok do vychlazené mísy. V umletém mase by měla být dobře patrná jednotlivá bílá zrnka tuku.
+      - tip: Jestliže se tuk začne roztírat do šedé pasty nebo mlýnek skřípe, přerušte mletí a dejte vše na 15 minut vychladit. Když se tuk příliš zahřeje, směs se špatně spojí a klobása bude drobivá a mastná.
+      - Rohlíky i se zbytkem mléka rozmačkejte vidličkou na hladkou kaši. Kaši i obě nádoby s masem dejte na {chill:30m} do lednice.
   - title: Umíchejte směs
     steps:
       - "Plec v sekáčku osolte {20 g soli}. Přidejte {0.5 tsp bílého pepře}, {0.5 tsp muškátového květu}, případně špetku {muškátového oříšku|muškátový oříšek}, {0.25 tsp hřebíčku} a najemno nastrouhanou {citronovou kůru|citronová kůra}. Mixujte přerušovaně, vždy 2–3 sekundy, celkem {timer:20-30s}, dokud nevznikne lepivá pasta."
-      - "Za chodu sekáčku po troškách přilévejte {100 ml smetany ke šlehání}, {80 ml bílého vína} a {1 vejce}. Jakmile je pasta hladká a lesklá, zhruba po 45 sekundách, přestaňte. Směs musí mít méně než 10 °C. Je-li teplejší, dejte ji na 15 minut vychladit."
-      - tip: "Sůl nejdřív vytáhne z libového masa bílkoviny. Tekutiny se pak vpracují do lepivého základu a nerozředí ho. Stejně postupuje řezník v kutru."
-      - "Pastu přendejte k boku do mísy a přidejte rohlíkovou kaši. Směs důkladně promíchejte pevnou stěrkou nebo ji míchejte {timer:1-2m} plochou metlou v robotu na nízký stupeň. Směs má být jemná, dobře pojená a při roztržení táhnout vlákna."
-      - "Na suché nepřilnavé pánvi smažte {timer:3-4m} placičku velikosti vlašského ořechu, aby byla propečená, a ochutnejte ji. Chcete-li výraznější vánoční chuť, přidejte až {0.25 tsp hřebíčku} a míchejte ještě 30 sekund."
+      - Za chodu sekáčku postupně přilévejte {100 ml smetany ke šlehání} a {80 ml bílého vína}. Přidejte {1 vejce}. Jakmile je směs hladká a lesklá, sekáček vypněte. Potrvá to cca 45 sekund. Teplota směsi musí zůstat pod 10 °C. Pokud se zahřeje víc, dejte ji na 15 minut vychladit.
+      - tip: Sůl pomůže z libového masa uvolnit bílkoviny. Směs díky tomu dobře váže tekutinu. Stejně postupuje řezník při míchání masa v kutru.
+      - K umletému boku přidejte rozmixovanou plec a rohlíkovou kaši. Vše důkladně propracujte pevnou stěrkou nebo v robotu plochou metlou na nízké otáčky {timer:1-2m}. Směs by měla být jemná a soudržná. Když kousek směsi roztáhnete mezi prsty, uvidíte krátká vlákna.
+      - Z kousku směsi velkého jako vlašský ořech vytvarujte placičku. Na suché nepřilnavé pánvi ji smažte {timer:3-4m}, až bude propečená. Ochutnejte ji. Pokud chcete koření zvýraznit, přidejte až {0.25 tsp hřebíčku} a míchejte ještě 30 sekund.
       - "Směs dejte na {chill:1h} do lednice. Mezitím vychlaďte části plničky nebo mlýnku, které přijdou do styku se směsí."
-      - tip: "Hřebíček snadno přebije ostatní koření a začne chutnat „lékárnicky“, druhou dávku proto přidejte jen tehdy, pokud se vám chuť placičky zdá málo výrazná. Sůl je dávkovaná naplno (cca 1,9 %), přisolte jen tehdy, je-li placička zjevně nedosolená."
+      - tip: Hřebíček snadno přebije ostatní koření. Další dávku přidejte jen tehdy, když ho v placičce skoro necítíte. Směs už obsahuje cca 1,9 % soli, proto přisolujte jen v případě, že je placička opravdu málo slaná.
   - title: Naplňte střívka
     steps:
-      - "Připravte pístovou plničku nebo sestavte mlýnek s plnicím nástavcem podle návodu k přístroji. Navlhčete hubici. Namočené střívko navlékněte na nástavec. Konec střívka cca 10 cm nechte volně viset."
-      - "Vložte směs do plničky nebo do mlýnku a pomalu ji posouvejte k ústí hubice. Jakmile směs dojde na konec nástavce, střívko zavažte. Správnou rychlost najdete během prvního metru: tak pomalou, abyste stíhali a do střívka se nedostával vzduch."
-      - "Plňte jednu dlouhou klobásu a rukou ji přidržujte, jak sjíždí z nástavce. Plňte natěsno, ale ne natvrdo: po lehkém stisknutí má zůstat důlek."
-      - tip: "Přecpané střívko praskne při stáčení nebo v troubě. Když se směs v mlýnku ohřeje, vychlaďte ji 15 minut."
-      - "Vzduchové bubliny propíchněte čistým špendlíkem. Klobásu přetočením rozdělte na {6} stejně velkých kusů (cca 180 g na kus). V místech přetočení ji rozkrojte, konce zavažte a každý kus volně stočte do šneka se zhruba 3 otočkami."
-      - "Klobásy rozložte na mřížku nebo na velký talíř či podnos s pečicím papírem nebo čistou utěrkou a nechte je v lednici nezakryté {chill:1-2h}, ideálně přes noc."
-      - tip: "Klobásy upečte nejpozději do 24 hodin od zamíchání směsi."
+      - Podle návodu sestavte pístovou plničku nebo mlýnek s plnicím nástavcem. Navlhčete hubici a navlékněte na ni namočené střívko. Na konci nechte cca 10 cm volně viset.
+      - Směs vložte do plničky nebo mlýnku. Pomalu ji posouvejte k ústí hubice. Až k němu dorazí, volný konec střívka zavažte. Během prvního metru si najdete tempo, při kterém stihnete klobásu přidržovat a do střívka se nedostane vzduch.
+      - Plňte jednu dlouhou klobásu a rukou ji přidržujte, jak sjíždí z hubice. Střívko nechte mírně volné. Po lehkém stisknutí by v klobáse měl zůstat důlek.
+      - tip: Příliš naplněné střívko může při stáčení nebo pečení prasknout. Pokud se směs v mlýnku zahřeje, dejte ji na 15 minut vychladit.
+      - Případné bubliny propíchněte čistým špendlíkem. Klobásu rozdělte přetočením na {6} stejně velkých dílů (cca 180 g na kus). V místech přetočení střívko rozřízněte a konce zavažte. Každou klobásu volně stočte do šneka, stačí cca 3 otočky.
+      - Klobásy rozložte na mřížku nebo na velký talíř či podnos vyložený pečicím papírem nebo čistou utěrkou. Nechte je nezakryté v lednici {chill:1-2h}, nejlépe přes noc.
+      - tip: Klobásy upečte nejpozději do 24 hodin od umíchání směsi.
   - title: Upečte klobásy
-    heat: Troubu předehřejte na **160 °C** (horní a spodní ohřev). V širokém hrnci ohřejte vodu na **80 °C** podle teploměru, hladina se má jen lehce chvět.
+    heat: Troubu předehřejte na **160 °C** s horním a dolním ohřevem. V širokém hrnci zahřejte vodu na **80 °C**. Teplotu ověřte teploměrem. Hladina by se měla jen lehce chvět.
     steps:
-      - "Po odležení zpevněte každého šneka dvěma špejlemi křížem. Na spaření, pečení, opečení na pánvi a krátký odpočinek před podáváním počítejte cca 35–45 minut."
-      - "Nejdřív ponořte do horké vody jen jednoho šneka a nechte ho tam {timer:30-60s}, až střívko zbělá a napne se. Zkontrolujte, že nepraskl. Pak stejně spařte ostatní, po jednom nebo po dvou, vyndejte je a osušte."
-      - tip: "Spaření střívko rovnoměrně stáhne dřív, než se dostane do suchého tepla, takže v troubě nepraskne. V teplejší vodě se náplň roztahuje rychleji, než střívko povolí, a klobása praskne už v hrnci."
-      - "Šneky položte na plech s pečicím papírem. Na potření z obou stran použijte {1 tbsp vepřového sádla} a pečte {bake:15m}."
-      - "Otočte je, přelijte výpekem z plechu a pečte dalších {bake:5-10m}, dokud nemají uprostřed 64 °C. Sondu zapíchněte z boku doprostřed šneka. Troubu pak vypněte a dvířka nechte pootevřená."
-      - "Šneky opečte na pánvi na středně silném ohni. Na pánev o průměru 28 cm dejte podle velikosti 2–3 šneky najednou, aby se nepřekrývali. Na opékání použijte {2 tbsp vepřového sádla}, které rozdělte mezi jednotlivé dávky. Opékejte {timer:1-2m} z každé strany, až jsou sytě zlatavé a uprostřed mají 70 °C. Hotové šneky přendejte do teplé trouby a před podáváním je nechte {cool:3-5m} odpočinout."
+      - Každou stočenou klobásu po odležení zpevněte dvěma špejlemi zapíchnutými křížem. Na spaření, pečení, opečení na pánvi a krátký odpočinek před podáváním si vyhraďte cca 35–45 minut.
+      - Nejprve do horké vody ponořte na {timer:30-60s} jednu klobásu. Střívko by mělo zbělat a napnout se. Zkontrolujte, že neprasklo. Stejně spařte ostatní klobásy, vždy jednu nebo dvě najednou. Vyjměte je z vody a osušte.
+      - tip: Při spaření se střívko rovnoměrně stáhne a v troubě pak méně praská. V příliš horké vodě se náplň rozpíná rychleji, než střívko povolí, takže může prasknout už v hrnci.
+      - Klobásy položte na plech vyložený pečicím papírem. Na potření z obou stran použijte {1 tbsp vepřového sádla}. Pečte {bake:15m}.
+      - Klobásy obraťte, přelijte výpekem a pečte ještě {bake:5-10m}, až teplota uvnitř dosáhne 64 °C. Sondu zasuňte z boku do středu klobásy. Troubu vypněte a dvířka nechte pootevřená.
+      - Klobásy opečte na pánvi na středně silném ohni. Do pánve o průměru 28 cm se vejdou 2–3 klobásy, neměly by se překrývat. Na opékání použijte {2 tbsp vepřového sádla} a rozdělte ho mezi jednotlivé várky. Opékejte {timer:1-2m} z každé strany. Klobásy by měly zezlátnout a uprostřed mít 70 °C. Přendejte je do teplé trouby a před podáváním je nechte {cool:3-5m} odpočinout.
       - tip: "Náplň je ze syrového vepřového, uprostřed proto musí mít 70 °C. Déle už ale klobásy nepečte, rychle vysychají a mají zůstat šťavnaté."
 ---
 
 ## Poznámky šéfkuchaře
 
-- **Předem:** Syrové, nespařené šneky zamrazte ještě v den výroby, každého zvlášť v mrazicím sáčku a naplocho. Vydrží 3 měsíce. Rozmrazujte je přes noc v lednici a upečte do 24 hodin od rozmrazení, postup začněte spařením.
-- **Skladování:** Upečené klobásy vydrží v lednici 2 dny. Ohřejte je v troubě na 160 °C, nebo je nakrájejte a krátce opečte na vepřovém sádle. Nespotřebovaná střívka znovu důkladně zasolte a uložte v uzavřené nádobě v lednici, nemrazte je.
+- **Předem:** Syrové klobásy zamrazte ještě před spařením v den přípravy. Každou vložte zvlášť do mrazicího sáčku a položte naplocho. V mrazáku vydrží 3 měsíce. Nechte je přes noc rozmrznout v lednici a do 24 hodin od rozmrazení je upečte. Začněte spařením.
+- **Skladování:** Upečené klobásy vydrží v lednici 2 dny. Ohřejte je v troubě při 160 °C nebo je nakrájejte a krátce opečte na sádle. Nepoužitá střívka znovu důkladně zasolte, uzavřete do nádoby a uložte do lednice. Nemrazte je.
 - **Obměny:**
-  - **S hovězím.** Pro o něco libovější a tmavší klobásu nahraďte 150 g vepřového boku hovězím z plece (čestrem).
+  - **S hovězím.** Pokud chcete o něco libovější a tmavší klobásu, nahraďte 150 g vepřového boku hovězím z plece (čestrem).
   - **Vepřová střívka.** Místo skopových můžete použít vepřová střívka kalibru 28/30. Jsou silnější a tužší, takže klobásy pečte o pár minut déle.
   - **Jen na pánvi.** Spařené šneky obalte v mouce a opékejte na vepřovém sádle na mírném až středním ohni. Prvních 8 minut je nechte pod pokličkou, pak je opékejte odkryté dozlatova z obou stran, až uvnitř dosáhnou 70 °C.
   - **Bez střívek.** Ze směsi vytvarujte malé karbanátky a opečte je na vepřovém sádle stejně jako šneky na pánvi.

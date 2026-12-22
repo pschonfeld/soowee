@@ -1,6 +1,6 @@
 ---
 title: BIR base gravy
-description: Hladká cibulovo-zeleninová omáčka, ze které britsko-indické restaurace (BIR) vaří skoro všechna kari. Udělá se jednou za čas ve velkém, cca 3,5 l, a z hotové gravy je pak butter chicken nebo madras za půl hodiny. Počítejte se třemi a půl hodinami, z nichž se omáčka většinu času vaří sama.
+description: V britských indických restauracích (BIR) je tahle hladká omáčka z cibule a další zeleniny základem téměř každého kari. Na jednu várku (cca 3,5 l) si vyhraďte tři a půl hodiny, většinu času se ale omáčka vaří sama. S hotovým základem pak zvládnete butter chicken nebo madras za půl hodiny.
 cuisine: Britsko-indická
 byline: Upraveno podle Misty Ricardo a The Curry Guy
 image: ../../../assets/recipes/bir-base-gravy.jpg
@@ -44,40 +44,40 @@ equipment:
 directions:
   - title: Připravte koření, pastu a zeleninu
     steps:
-      - V misce smíchejte {6 tsp mletého kmínu}, {6 tsp mletého koriandru}, {6 tsp mleté kurkumy}, {6 tsp jemného kari koření}, {3 tsp sladké papriky} a {1 tsp garam masaly}. Odměřte {2 tbsp} směsi do omáčky, zbytek uložte do uzavřené sklenice na další kari.
-      - Oloupejte {40 g zázvoru}, nakrájejte ho na menší kousky a se {40 g česneku} a {30 ml vody} ho v sekáčku rozmixujte na hladkou pastu.
+      - V misce promíchejte {6 tsp mletého kmínu}, {6 tsp mletého koriandru}, {6 tsp mleté kurkumy}, {6 tsp jemného kari koření}, {3 tsp sladké papriky} a {1 tsp garam masaly}. Na omáčku si odměřte {2 tbsp} směsi. Zbytek schovejte v dobře uzavřené sklenici na příště.
+      - Oloupejte {40 g zázvoru} a nakrájejte ho na menší kousky. Do sekáčku přidejte k zázvoru {40 g česneku} a {30 ml vody}. Rozmixujte dohladka.
       - Nahrubo nakrájejte {1.5 kg cibule}, {100 g mrkve}, {zelenou papriku|zelená paprika} a {100 g brambor}.
-  - title: Zpoťte zeleninu
+  - title: Poduste zeleninu
     steps:
-      - V hrnci na středním ohni rozehřejte {200 ml slunečnicového nebo řepkového oleje}. Přidejte nakrájenou zeleninu a pastu, osolte {1.5 tsp soli} a promíchejte.
-      - Hrnec přikryjte poklicí, zmírněte ohřev na mírný a zeleninu nechte potit {simmer:1h}. Občas ji promíchejte. Má být úplně měkká a sladká, ale nesmí zhnědnout.
+      - V hrnci na středním ohni rozehřejte {200 ml slunečnicového nebo řepkového oleje}. Přidejte nakrájenou zeleninu a zázvorovo-česnekovou pastu, osolte {1.5 tsp soli} a promíchejte.
+      - Hrnec přiklopte a zeleninu duste na mírném ohni {simmer:1h}. Občas ji promíchejte. Měla by úplně změknout a zesládnout, ale nesmí zhnědnout.
   - title: Uvařte omáčku
     steps:
-      - Vmíchejte odměřené {2 tbsp} směsi koření, {1 tsp mleté kurkumy} a {1 tsp garam masaly} a za stálého míchání je opékejte {timer:1-2m}, až se rozvoní.
+      - Vmíchejte {2 tbsp} připravené směsi koření, {1 tsp mleté kurkumy} a {1 tsp garam masaly}. Za stálého míchání koření {timer:1-2m} restujte, až se rozvoní.
       - "{160 g rajčatového protlaku} rozmíchejte s {480 ml vody} a vlijte do hrnce. Přidejte {40 g kokosového krému}, {1 tsp cukru krupice} a {2 L vody}."
-      - tip: Koncentrát vždy nařeďte třemi díly vody. Nenaředěný dává omáčce ostrou, kyselou chuť.
+      - tip: Rajčatový protlak zřeďte třemi díly vody. Jinak by měla omáčka příliš ostrou, kyselou chuť.
       - Omáčku přiveďte k varu, zmírněte ohřev a bez poklice ji vařte {simmer:1h}. Občas ji promíchejte.
-  - title: Rozmixujte a dovařte
+  - title: Rozmixujte a dovařte omáčku
     steps:
       - Hrnec stáhněte z ohně a omáčku tyčovým mixérem rozmixujte úplně dohladka.
-      - tip: Hlavici mixéru držte celou ponořenou, horká omáčka jinak prská.
-      - Vraťte hrnec na oheň a omáčku vařte bez poklice ještě {simmer:20-30m}. Je-li hustá, přilijte trochu horké vody. Má být řídká jako polotučné mléko.
-  - title: Zchlaďte a uložte
+      - tip: Hlavici mixéru nechte celou pod hladinou, aby horká omáčka nestříkala.
+      - Omáčku vraťte na plotnu a bez pokličky ji vařte ještě {simmer:20-30m}. Měla by být řídká jako polotučné mléko. Pokud je hustší, přilijte trochu horké vody.
+  - title: Nechte omáčku vychladnout
     steps:
-      - Omáčku rozdělte do mělkých nádob, ideálně po {650 ml}, což je jedna dávka butter chicken pro 4. Nechte ji vychladnout {cool:30m} a do 2 hodin ji dejte do lednice nebo mrazáku.
+      - Omáčku rozdělte do mělkých nádob, nejlépe po {650 ml}. Takové množství vystačí na butter chicken pro 4 osoby. Nechte omáčku {cool:30m} chladnout a do 2 hodin ji uložte do lednice nebo mrazáku.
 ---
 
 ## Poznámky šéfkuchaře
 
-- **Skladování:** V lednici vydrží 4 dny, v mrazáku 3–6 měsíců. Před vařením kari ji vždy ohřejte do horka a případně zřeďte, aby byla tekutá a dala se lít naběračkou.
-- **Obměny:** Na konci vaření můžete přidat hrst stonků koriandru. Bohatší verze má víc kokosového krému nebo kousek másla, lehčí méně oleje a žádný kokos.
+- **Skladování:** V lednici omáčka vydrží 4 dny, v mrazáku 3–6 měsíců. Před přípravou kari ji důkladně prohřejte. Podle potřeby ji zřeďte tak, aby z naběračky volně stékala.
+- **Obměny:** Na konci vaření můžete přidat hrst stonků koriandru. Pro jemnější chuť přidejte víc kokosového krému nebo kousek másla. Na lehčí verzi použijte méně oleje a kokos vynechte.
 - **Podávání:** Základ pro [butter chicken](../butter-chicken/), chicken tikka masala, madras, vindaloo, kormu nebo jalfrezi.
 
 ## Alergeny
 
-- **Celer:** může být v kupovaném kari koření; zkontrolujte složení na obalu.
-- **Hořčice:** může být v kupovaném kari koření; zkontrolujte složení na obalu.
+- **Celer:** může být v kupovaném kari koření. Zkontrolujte složení na obalu.
+- **Hořčice:** může být v kupovaném kari koření. Zkontrolujte složení na obalu.
 
 ## Zdroj
 
-Upraveno podle Misty Ricardo’s Curry Compendium a The Curry Guy, podle tradičních postupů britsko-indických restaurací.
+Upraveno podle Misty Ricardo’s Curry Compendium a The Curry Guy s využitím tradičních postupů britských indických restaurací.

@@ -1,6 +1,6 @@
 ---
 title: Boloňská omáčka
-description: Dlouho dušené boloňské ragù z hovězího, vepřového a telecího masa, s výraznou rajčatovou chutí, zjemněné mlékem a podávané s vaječnými tagliatelle. Počítejte s více než čtyřmi hodinami, z toho tři se ragù dusí samo.
+description: Boloňské ragù z hovězího, vepřového a telecího masa má výraznou chuť rajčat, kterou zjemní mléko. Podávejte ho s vaječnými tagliatelle. Na přípravu si vyhraďte něco přes čtyři hodiny, z toho se ragù tři hodiny zvolna dusí.
 cuisine: Italská
 byline: Upraveno podle Vincenzo’s Plate
 image: ../../../assets/recipes/bolognese-sauce.jpg
@@ -42,48 +42,48 @@ ingredients:
       - { qty: 500, unit: g, name: vaječných tagliatelle, note: "sušených, případně pappardelle" }
       - { qty: 60, unit: g, name: Parmigiano Reggiano, note: "najemno nastrouhaného, k podávání" }
 equipment:
-  - { name: Hrnec, note: "s tlustým dnem, 5 l" }
+  - { name: Hrnec, note: "se silným dnem, 5 l" }
   - { name: Velký hrnec na těstoviny, note: "7–8 l" }
 directions:
   - title: Připravte soffritto
     steps:
-      - V hrnci s tlustým dnem na mírném ohni rozehřejte {3 tbsp olivového oleje}.
-      - Přidejte {červenou cibuli|červená cibule}, {mrkve}, {stonky řapíkatého celeru} a {1 g mořské soli}. Zvolna restujte {timer:12-15m} a občas promíchejte. Zelenina změkne, zesládne a zesklovatí, ale nesmí zhnědnout.
-      - tip: Zeleninu nasekejte nadrobno, na kousky velké cca 3 mm, aby se v omáčce rozpustila. Hodí se i kuchyňský robot, jen ho zapínejte krátkými pulzy, aby se zelenina nezměnila v kaši. Zelenina nesmí zhnědnout.
+      - V hrnci se silným dnem rozehřejte na mírném ohni {3 tbsp olivového oleje}.
+      - Přidejte {červenou cibuli|červená cibule}, {mrkve} a {stonky řapíkatého celeru}. Zeleninu osolte {1 g mořské soli} a za občasného míchání ji zvolna restujte {timer:12-15m}. Cibule zesklovatí, mrkev a celer změknou a zesládnou. Zeleninu nenechte zhnědnout.
+      - tip: Zeleninu nakrájejte na kostičky velké cca 3 mm, aby se v omáčce téměř rozvařila. Pokud ji sekáte v robotu, zapínejte ho jen krátce, ať ze zeleniny není kaše.
   - title: Opečte maso
     steps:
-      - Zesilte ohřev na silný a přidejte {vepřové mleté|vepřového mletého}, {hovězí mleté|hovězího mletého} a {telecí mleté|telecího mletého}. Maso rozprostřete po soffritu a 2–3 minuty ho nechte nerušeně smažit. Pak ho dřevěnou vařečkou rozdrobte na drobné kousky.
-      - Smažte dál {timer:15-20m} a občas promíchejte. Z masa se vyvaří všechna šťáva, začne prskat na vlastním tuku a místy lehce zhnědne. Nesmí zkřupavět.
-      - tip: Nespokojte se s tím, že maso přestalo být růžové. Dokud se z něj nevyvaří voda, spíš se vaří, než smaží, a právě opečením získá ragù hloubku chuti. Že se maso začalo opékat, poznáte podle prskání tuku.
-      - Osolte {10 g mořské soli} a opepřete {černým pepřem|černý pepř}.
+      - Na silném ohni začněte opékat {mleté vepřové|vepřového mletého}, {hovězí|hovězího mletého} a {telecí maso|telecího mletého}. Maso rozprostřete po zelenině a nechte ho 2–3 minuty bez míchání. Pak ho vařečkou rozdělte na malé kousky.
+      - Maso za občasného míchání opékejte ještě {timer:15-20m}. Jakmile se šťáva odpaří, maso začne na vlastním tuku prskat a místy lehce zhnědne. Neopékejte ho dokřupava.
+      - tip: I když už maso není růžové, s dalším krokem ještě počkejte. Dokud je v hrnci šťáva, maso se v ní dusí. Teprve opečením získá ragù výraznější chuť.
+      - Maso osolte {10 g mořské soli} a dochuťte {černým pepřem|černý pepř}.
   - title: Přidejte víno a rajčata
     steps:
-      - Maso odsuňte ke stranám a doprostřed hrnce přidejte {70 g rajčatového protlaku}. Opékejte ho v tuku {timer:2m} a stále míchejte. Protlak o odstín ztmavne. Pak ho vmíchejte do masa.
-      - Nalijte {240 ml červeného vína}. Vařte a seškrabujte přitom připečeniny ode dna, dokud nevyprchá vůně alkoholu a víno se téměř nevyvaří.
-      - Vmíchejte {1 L passaty}. Do hrnce rozmačkejte v ruce {400 g loupaných rajčat} a plechovku vypláchněte trochou horké {vody}.
-  - title: Nechte ragù dusit
+      - Maso odhrňte ke krajům hrnce a doprostřed dejte {70 g rajčatového protlaku}. Za stálého míchání ho na tuku {timer:2m} opékejte. Jakmile trochu ztmavne, vmíchejte ho do masa.
+      - Přilijte {240 ml červeného vína} a vařečkou uvolněte ze dna hrnce přípečky. Vařte, až se víno téměř vyvaří a už z něj nebude cítit alkohol.
+      - Vmíchejte {1 L passaty}. Nad hrncem v ruce rozmačkejte {400 g loupaných rajčat}. Plechovku vypláchněte trochou horké {vody} a obsah vlijte do hrnce.
+  - title: Duste ragù
     steps:
-      - Přiveďte ragù do mírného varu, hrnec přikryjte víkem s pootevřenou škvírou a stáhněte oheň na nejslabší. Nechte ragù {simmer:1h} jen sotva probublávat. Jen tu a tam má na hladině prasknout bublina. Každých 30 minut ragù promíchejte a seškrábněte připečeniny ode dna.
-      - Vmíchejte {240 ml mléka} a {500 ml vody} z rychlovarné konvice. Pod pootevřeným víkem nechte ještě {simmer:1h} dusit, dokud mléko nezmizí v omáčce.
-      - tip: Mléko se do ragù přidává uprostřed dušení, jak předepisuje boloňský recept. Stihne se vstřebat a zjemní kyselost vína a rajčat. Přilité až v posledních minutách by omáčku většinou jen zředilo.
-      - Sundejte víko a nechte ještě {simmer:1-2h} dusit. Je-li omáčka příliš hustá, podle potřeby dolijte až {500 ml vody}. Ragù je hotové, když je maso velmi měkké, omáčka hustá a lesklá a tuk vystoupí na povrch.
-      - tip: Připaluje-li se omáčka ke dnu, je oheň příliš silný. Přesuňte hrnec na nejmenší hořák nebo pod něj dejte rozptylovač plamene.
-      - Lžící odeberte z povrchu část tuku, trochu ho nechte pro lesk. Ochutnejte a podle potřeby dosolte až {4 g mořské soli} a dopepřete {černým pepřem|černý pepř}.
+      - Ragù přiveďte k mírnému varu. Hrnec přiklopte, pokličku nechte pootevřenou a stáhněte ohřev na nejnižší stupeň. Ragù nechte {simmer:1h} jen zlehka probublávat. Každých 30 minut ho promíchejte a vařečkou uvolněte přípečky ze dna.
+      - Vmíchejte {240 ml mléka} a {500 ml horké vody|vody} z konvice. Pod pootevřenou pokličkou duste ragù ještě {simmer:1h}, až se mléko s omáčkou úplně spojí.
+      - tip: Mléko přidejte v polovině dušení, aby mělo čas zjemnit kyselost vína a rajčat. Kdybyste ho přilili až na závěr, omáčku byste hlavně naředili.
+      - Sundejte pokličku a ragù duste ještě {simmer:1-2h}. Pokud příliš zhoustne, přilijte podle potřeby až {500 ml vody}. Hotové ragù poznáte podle měkkého masa a husté, lesklé omáčky. Na povrch vystoupí tuk.
+      - tip: Pokud se ragù u dna připaluje, zmírněte ohřev. Na plynovém sporáku přesuňte hrnec na nejmenší hořák nebo použijte rozptylovač plamene.
+      - Lžící seberte z povrchu část tuku. Trochu ho v omáčce nechte, aby se leskla. Ragù ochutnejte, podle potřeby dosolte až {4 g mořské soli} a dochuťte {černým pepřem|černý pepř}.
   - title: Uvařte těstoviny a podávejte
     steps:
       - Cca 20 minut před dokončením ragù přiveďte ve velkém hrnci k varu {5 L vody} a osolte ji {50 g hrubozrnné soli}.
-      - Vařte {500 g vaječných tagliatelle} o 1–2 minuty kratší dobu, než je uvedeno na obalu.
-      - Odlijte si {250 ml} vody z vaření a těstoviny sceďte.
-      - Vraťte těstoviny do prázdného velkého hrnce, přidejte ragù a trochu vody z vaření. Na mírném ohni je promíchávejte {timer:1-2m}. Podle potřeby přilévejte vodu z vaření, až bude každá stužka obalená a lesklá.
-      - tip: Těstoviny se dovaří v omáčce a jejich škrob obojí spojí, takže ragù na těstovinách drží, místo aby leželo navrchu.
-      - Podávejte v ohřátých hlubokých talířích a {Parmigiano Reggiano} dejte na stůl.
+      - Do vroucí vody vložte {500 g vaječných tagliatelle}. Vařte je o 1–2 minuty méně, než uvádí návod na obalu.
+      - Než těstoviny scedíte, dejte si stranou {250 ml} vody z vaření.
+      - Scezené těstoviny vraťte do hrnce. Přidejte ragù a trochu vody z těstovin. Na mírném ohni vše {timer:1-2m} promíchávejte. Vodu přilévejte po troškách, až lesklá omáčka obalí každou stužku těstovin.
+      - tip: Těstoviny se v ragù dovaří a díky škrobu z vody na nich omáčka dobře drží.
+      - Těstoviny rozdělte do nahřátých hlubokých talířů. Sýr {Parmigiano Reggiano} podávejte zvlášť.
 ---
 
 ## Poznámky šéfkuchaře
 
-- **Předem:** Ragù je druhý den chutnější, takže ho můžete uvařit den nebo dva předem. S čerstvě uvařenými těstovinami ho smíchejte až v den podávání.
-- **Skladování:** Ragù do 2 hodin rozložte do mělkých nádob a nechte vychladnout. V lednici vydrží 3 dny, v mrazáku 3 měsíce. Ohřívejte ho zvolna s trochou vody, až začne bublat.
-- **Obměny:** Pokud nesehnáte telecí maso, použijte místo hovězího a telecího 500 g hovězího mletého. Pro oficiálně zaregistrovanou boloňskou verzi nejdřív v oleji pozvolna vypečte 150 g nasekané čerstvé pancetty, teprve potom přidejte zeleninu. Použijte jen hovězí a vepřové maso (telecí se tam nepoužívá) a mnohem méně rajčat: na 400 g masa cca 200 g passaty a 1 lžíci rajčatového protlaku. Bílé víno je původnější volba, červené je ale také povolené.
+- **Předem:** Ragù chutná druhý den ještě lépe. Klidně ho uvařte den nebo dva předem a s čerstvě uvařenými těstovinami promíchejte až těsně před podáváním.
+- **Skladování:** Ragù rozdělte do mělkých nádob a do 2 hodin ho uložte do lednice. V lednici vydrží 3 dny, v mrazáku 3 měsíce. Ohřívejte ho zvolna s trochou vody, až začne probublávat.
+- **Obměny:** Pokud neseženete telecí, použijte místo směsi hovězího a telecího masa 500 g mletého hovězího. Podle registrovaného boloňského receptu nejprve na oleji zvolna vyškvařte 150 g nasekané čerstvé pancetty, teprve potom přidejte zeleninu. Použijte jen hovězí a vepřové maso a mnohem méně rajčat: na 400 g masa cca 200 g passaty a 1 lžíci rajčatového protlaku. Tradičně se používá bílé víno, ale můžete sáhnout i po červeném.
 - **Podávání:** Hodí se k němu středně plné červené víno, například Sangiovese di Romagna nebo Chianti Classico.
 
 ## Alergeny
@@ -91,9 +91,9 @@ directions:
 - **Lepek:** vaječné tagliatelle. Použijte bezlepkové těstoviny.
 - **Vejce:** vaječné tagliatelle.
 - **Mléko:** mléko a Parmigiano Reggiano.
-- **Celer:** v soffritu.
+- **Celer:** řapíkatý celer v zeleninovém základu.
 - **Oxid siřičitý a siřičitany:** červené víno.
 
 ## Zdroj
 
-Upraveno podle [Vincenzo’s Plate: Authentic Bolognese Sauce](https://youtu.be/Gyz7s3cFjZU), videorecept.
+"Upraveno podle videoreceptu [Vincenzo’s Plate: Authentic Bolognese Sauce](https://youtu.be/Gyz7s3cFjZU)."

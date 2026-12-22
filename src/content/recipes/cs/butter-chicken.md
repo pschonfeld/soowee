@@ -1,6 +1,6 @@
 ---
 title: Butter chicken
-description: Krémové kari z kuřecích stehen v rajčatovo-smetanové omáčce s máslem a kasuri methi, uvařené technikou britsko-indických restaurací z hotové base gravy. Marinované maso se vaří rovnou v omáčce, takže jogurt z marinády ji zahustí. Kuře nechte marinovat aspoň hodinu, ideálně přes noc, a base gravy si uvařte předem.
+description: Kuřecí stehna se dusí přímo v rajčatové omáčce s máslem, smetanou a kasuri methi. Jogurt, který na mase po marinování zůstane, omáčku zahustí. Základní omáčku (base gravy) si uvařte předem a kuře naložte alespoň na hodinu, nejlépe přes noc.
 cuisine: Britsko-indická
 image: ../../../assets/recipes/butter-chicken.jpg
 imageAlt: Butter chicken se smetanou a koriandrem, v pozadí rýže basmati a naan
@@ -44,36 +44,36 @@ ingredients:
 equipment:
   - { name: Široká hluboká pánev s poklicí, note: "⌀ 28–30 cm" }
   - { name: Rendlík, note: na horkou base gravy }
-  - Zapichovací teploměr
+  - Vpichový teploměr
   - { name: Malá kovová miska nebo alobal, note: "na uhlík, volitelně" }
 directions:
   - title: Naložte kuře
     steps:
-      - Oloupejte {25 g zázvoru}, nakrájejte ho na menší kousky a se {25 g česneku} a {15 ml vody} ho v sekáčku rozmixujte na hladkou pastu.
+      - Oloupejte {25 g zázvoru} a nakrájejte ho na menší kousky. Do sekáčku přidejte k zázvoru {25 g česneku} a {15 ml vody}. Rozmixujte dohladka.
       - "{800 g kuřecích stehen} nakrájejte na kousky velké cca 3 cm."
-      - tip: Maso se vaří jen v omáčce, takže větší kousky by se nestihly propéct.
+      - tip: Kuře se vaří rovnou v omáčce. Větší kousky by uprostřed mohly zůstat syrové.
       - V míse smíchejte {300 g bílého jogurtu}, {2 tbsp} pasty, {2 tsp garam masaly}, {1 tsp mleté kurkumy}, {1 tsp jemného chilli}, {12 g soli} a {2 tbsp citronové šťávy}. Vmíchejte maso, mísu zakryjte a nechte v lednici marinovat aspoň {marinate:1h}, ideálně přes noc.
-  - title: Rozvoňte koření
+  - title: Nechte koření rozvonět
     steps:
-      - V rendlíku ohřejte {650 ml BIR base gravy} do horka a nechte ji stát na mírném ohni vedle sporáku.
-      - Maso vyndejte z marinády a nechte přebytečnou marinádu okapat. Jogurt, který na mase zůstane, nestírejte.
+      - V rendlíku zahřejte {650 ml BIR base gravy}. Omáčku udržujte na mírném ohni horkou.
+      - Maso vyjměte z marinády a nechte okapat. Jogurt, který na mase ulpěl, nestírejte.
       - V pánvi na středně silném ohni rozehřejte {40 g ghí} a {50 g másla}. Přidejte {2 tsp} pasty a restujte {timer:30s}, až se rozvoní.
-      - Přidejte {3 tsp curry house mixu} a {1 tsp garam masaly} a míchejte {timer:30s}. Pak přilijte lžíci horké gravy, aby se koření nepřipálilo.
+      - Přidejte {3 tsp curry house mixu} a {1 tsp garam masaly}. Míchejte {timer:30s} a pak přilijte lžíci horké základní omáčky, aby se koření nepřipálilo.
   - title: Přidejte rajčata a kuře
     steps:
-      - "{40 g rajčatového protlaku} rozmíchejte se {120 ml vody} a vlijte do pánve. Zesilte ohřev na silný a vařte {timer:2-3m}, až omáčka zhoustne a na dně se začne lehce připékat. Připečeniny seškrabujte a vmíchejte zpět."
-      - tip: Lehce zkaramelizovaný protlak dá omáčce hloubku restaurační verze. Nesmí ale zčernat. Když začne vonět spáleně, přilijte trochu gravy.
+      - Rozmíchejte {40 g rajčatového protlaku} ve {120 ml vody} a směs vlijte do pánve. Na silném ohni vařte {timer:2-3m}, až omáčka zhoustne a začne se u dna lehce přichytávat. Přípečky uvolňujte vařečkou a vmíchávejte do omáčky.
+      - tip: Protlak nechte lehce zkaramelizovat, omáčka tak získá výraznější chuť. Nesmí ale zčernat. Pokud se začne připalovat, přilijte trochu základní omáčky.
       - Přidejte okapané maso, promíchejte ho s omáčkou a nechte ho {timer:2m} zatáhnout.
   - title: Přilévejte base gravy
     steps:
-      - Přilijte naběračku, cca {160 ml}, horké gravy, promíchejte a na středně silném ohni vařte, až omáčka zhoustne a u okrajů pánve začne bublat v malých kráterech. Stejně přidejte zbytek gravy ve třech dávkách, celkem {timer:10-12m}.
-      - tip: Kuře pouští šťávu, proto omáčka může být řidší, než čekáte. Nechte každou dávku pořádně zredukovat, než přidáte další.
-      - Rozřízněte největší kousek masa. Uvnitř nesmí být růžový a teploměr má ukázat aspoň 80 °C. Jestli ne, vařte ještě {timer:2-3m}.
+      - Přilijte naběračku horké základní omáčky (cca {160 ml}) a promíchejte. Vařte na středně silném ohni, až omáčka zhoustne a u okrajů pánve se začnou tvořit drobné bublinky. Stejně postupujte se zbytkem omáčky, který přidejte ve třech dávkách. Celkem to potrvá {timer:10-12m}.
+      - tip: Kuře při vaření pustí šťávu. Než přilijete další naběračku, nechte omáčku vždy znovu zhoustnout.
+      - Uprostřed největšího kousku masa by měl teploměr ukázat alespoň 80 °C. Po rozkrojení by maso uvnitř nemělo být růžové. Pokud ještě není hotové, vařte ho dalších {timer:2-3m}.
   - title: Dokončete omáčku
     steps:
-      - Vmíchejte {175 ml smetany ke šlehání} a {2 tsp medu nebo cukru krupice}. {2 tsp kasuri methi} rozemněte mezi dlaněmi přímo nad pánví a vmíchejte. Nechte jemně probublávat {simmer:2-3m}.
-      - Ochutnejte a dosolte {solí|sůl}. Pánev stáhněte z ohně a vmíchejte {25 g másla}, až se omáčka zaleskne.
-  - title: Dejte omáčce kouřové aroma (volitelně)
+      - Vmíchejte {175 ml smetany ke šlehání} a {2 tsp medu nebo cukru krupice}. Nad pánví rozemněte mezi dlaněmi {2 tsp kasuri methi}. Promíchejte a nechte omáčku {simmer:2-3m} zvolna probublávat.
+      - Ochutnejte a podle potřeby dosolte {solí|sůl}. Pánev odstavte a vmíchejte {25 g másla}, až se omáčka zaleskne.
+  - title: Ovoňte omáčku kouřem (volitelně)
     steps:
       - Kleštěmi podržte {1 kousek dřevěného uhlí} nad plamenem plynového hořáku {timer:5-8m}, až celý zčervená a pokryje se šedým popelem.
       - Do středu omáčky postavte malou kovovou misku nebo misku z alobalu a vložte do ní uhlík. Pokapejte ho {5 g ghí} a pánev hned přikryjte poklicí. Nechte omáčku nasát kouř {timer:2-3m}.
@@ -81,12 +81,12 @@ directions:
       - tip: Indicky se tomu říká dhungar a nahrazuje kouřový tón tandooru. Pracujte u zapnuté digestoře a uhlík nechte vyhasnout v misce s vodou.
   - title: Podávejte
     steps:
-      - Omáčku s masem nandejte do misek, pokapejte {25 ml smetany ke šlehání} a ozdobte lístky {čerstvého koriandru|čerstvý koriandr}.
+      - Kuře s omáčkou rozdělte do misek, pokapejte {25 ml smetany ke šlehání} a ozdobte lístky {čerstvého koriandru|čerstvý koriandr}.
 ---
 
 ## Poznámky šéfkuchaře
 
-- **Předem:** [BIR base gravy](../bir-base-gravy/) i curry house mix si připravte předem, gravy vydrží v mrazáku měsíce. Kuře můžete naložit večer předem.
+- **Předem:** [BIR base gravy](../bir-base-gravy/) i směs koření curry house mix si připravte předem. Základní omáčka vydrží v mrazáku několik měsíců. Kuře můžete naložit už večer předem.
 - **Skladování:** Hotové jídlo vydrží v lednici 2 dny. Ohřívejte ho zvolna na pánvi s trochou gravy nebo vody.
 - **Obměny:** Místo stehen můžete použít kuřecí prsa, ta vařte jen do 74 °C uprostřed, jinak vyschnou. Kašmírské chilli dá omáčce typickou oranžovočervenou barvu bez barviva.
 - **Podávání:** S rýží basmati, naanem nebo parathou.
@@ -94,5 +94,5 @@ directions:
 ## Alergeny
 
 - **Mléko:** jogurt, ghí, máslo a smetana.
-- **Celer:** může být v kupovaném kari koření v base gravy a curry house mixu; zkontrolujte složení na obalu.
-- **Hořčice:** může být v kupovaném kari koření v base gravy a curry house mixu; zkontrolujte složení na obalu.
+- **Celer:** může být součástí kari koření použitého v base gravy a ve směsi curry house mix. Zkontrolujte složení na obalu.
+- **Hořčice:** může být součástí kari koření použitého v base gravy a ve směsi curry house mix. Zkontrolujte složení na obalu.
