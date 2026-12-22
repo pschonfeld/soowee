@@ -101,9 +101,10 @@
   /* On short screens the hero is taller than photo + mirror. Below the mirror only the hero background
      (--backdrop-edge, the average of the photo's top edge) shows, and the mirror's last row, which varies
      across the width, would end on it in a hard line. Fading the far end into that colour hides the seam.
-     The mask is in the element's own (flipped) space, so "to top" fades its visual bottom. */
-  -webkit-mask-image: linear-gradient(to top, #000 40%, transparent);
-  mask-image: linear-gradient(to top, #000 40%, transparent);
+     The mask is in the element's own (flipped) space, so "to top" fades its visual bottom.
+     Finish before the edge so pixel rounding cannot expose the last row of the mirror. */
+  -webkit-mask-image: linear-gradient(to top, #000 40%, rgb(0 0 0 / 0.1) 83%, transparent 96%);
+  mask-image: linear-gradient(to top, #000 40%, rgb(0 0 0 / 0.1) 83%, transparent 96%);
 }
 
 /* Darkens the backdrop under the text; its strength is computed per photo for WCAG AA. */
