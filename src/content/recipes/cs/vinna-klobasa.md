@@ -5,7 +5,7 @@ featured: false
 cuisine: Česká
 byline: Upraveno podle Romana Vaňka
 image: ../../../assets/recipes/vinna-klobasa.webp
-imageAlt: Člověk v černé zástěře drží bílý talíř s opečenou vinnou klobásou stočenou do šneka, chlebem a hořčicí.
+imageAlt: Opečená vinná klobása stočená do šneka s bramborovým salátem na modrobílém talíři
 yield:
   servings: 6
 time:

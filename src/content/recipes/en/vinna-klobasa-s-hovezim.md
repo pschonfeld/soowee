@@ -5,7 +5,7 @@ featured: false
 cuisine: Czech
 byline: Our own recipe, inspired by the Naše maso butcher’s
 image: ../../../assets/recipes/vinna-klobasa-s-hovezim.jpg
-imageAlt: Illustration of a browned wine sausage coiled on a white plate, with mustard and a slice of bread beside it
+imageAlt: A cook holding a plate of coiled beef and pork wine sausage with rye bread and mustard
 yield:
   servings: 6
 time:

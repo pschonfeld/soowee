@@ -5,11 +5,7 @@ featured: false
 cuisine: Italská
 byline: Upraveno podle Vincenzo’s Plate
 image: ../../../assets/recipes/tiramisu.jpg
-imageAlt: Porce tiramisu s kakaem a čokoládovými hoblinkami. Vedle leží vidlička.
-imageCredit:
-  author: Jay
-  license: Unsplash License
-  url: https://unsplash.com/photos/a-slice-of-tiramisu-cake-with-cocoa-and-chocolate-shavings-Rjc0kwgs1ps
+imageAlt: Řez tiramisu s vrstvami piškotů a mascarpone, posypaný kakaem a čokoládovými hoblinkami
 source:
   label: Původní recept
   title: "Vincenzo’s Plate: Authentic Tiramisu"

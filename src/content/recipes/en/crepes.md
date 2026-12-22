@@ -4,11 +4,7 @@ description: Thin, supple French crêpes with a quiet note of brown butter and o
 featured: false
 cuisine: French
 image: ../../../assets/recipes/crepes.jpg
-imageAlt: Thin golden crêpes folded into quarters on a white plate, with yoghurt, flaked almonds and a strawberry
-imageCredit:
-  author: Svitlana
-  license: Unsplash License
-  url: https://unsplash.com/photos/a-plate-of-food-0MuOPAOFjrc
+imageAlt: Thin crêpes with strawberries, jam and a dollop of cream
 yield:
   servings: 4
   pieces:

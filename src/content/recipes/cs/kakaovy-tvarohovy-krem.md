@@ -4,11 +4,7 @@ description: Doma tomuhle kakaovému krému říkáme bobík. Stačí polotučn�
 featured: false
 cuisine: Česká
 image: ../../../assets/recipes/kakaovy-tvarohovy-krem.jpg
-imageAlt: Dvě skleničky čokoládového krému s černým a červeným rybízem, lístkem bazalky a kostkou hořké čokolády, vedle další čokoláda na dřevěném prkénku
-imageCredit:
-  author: Adam Hornyak
-  license: Unsplash License
-  url: https://unsplash.com/photos/two-glasses-filled-with-chocolate-pudding-on-top-of-a-wooden-table-tQJrHa43aFs
+imageAlt: Kakaový tvarohový krém s medvídkem z plátků banánu a borůvek
 yield:
   servings: 6
 time:

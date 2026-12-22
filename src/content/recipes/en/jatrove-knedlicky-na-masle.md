@@ -4,7 +4,7 @@ description: Soft, juicy little dumplings of beef liver, butter and marjoram for
 featured: false
 cuisine: Czech
 image: ../../../assets/recipes/jatrove-knedlicky-na-masle.jpg
-imageAlt: Illustration of a plate of clear beef broth with liver dumplings, noodles, carrot and chives
+imageAlt: Golden broth being poured over liver dumplings and noodles
 yield:
   servings: 12
   pieces:

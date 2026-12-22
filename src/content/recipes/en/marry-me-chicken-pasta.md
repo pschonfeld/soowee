@@ -3,11 +3,7 @@ title: Marry Me Chicken Pasta
 description: A modern Italian-American bistro dish. Browned chicken thighs finish cooking in a sauce of reduced stock, cream and Parmigiano, sharpened by sun-dried tomatoes and tossed with tagliatelle.
 cuisine: Italian-American
 image: ../../../assets/recipes/marry-me-chicken-pasta.jpg
-imageAlt: Tagliatelle with chicken in a creamy sauce, scattered with parsley and grated Parmigiano, in a speckled grey bowl on white marble
-imageCredit:
-  author: Sama Hosseini
-  license: Unsplash License
-  url: https://unsplash.com/photos/pasta-dish-on-white-ceramic-bowl-wTBGTwHlf0c
+imageAlt: A pan of creamy tagliatelle with chicken, sun-dried tomatoes and basil
 yield:
   servings: 4
 time:
