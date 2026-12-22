@@ -16,6 +16,8 @@ const RECIPES = [
   { path: '/en/cokoladova-granola/', title: 'Chocolate Granola', ingredients: 14, sections: 4 },
   { path: '/en/bir-base-gravy/', title: 'BIR Base Gravy', ingredients: 21, sections: 5 },
   { path: '/en/butter-chicken/', title: 'Butter Chicken', ingredients: 24, sections: 7 },
+  { path: '/en/vinna-klobasa-s-hovezim/', title: 'Czech Wine Sausage with Beef', ingredients: 15, sections: 6 },
+  { path: '/en/jatrove-knedlicky-na-masle/', title: 'Buttery Liver Dumplings', ingredients: 13, sections: 5 },
 ];
 
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];

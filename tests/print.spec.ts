@@ -19,6 +19,8 @@ const SLUGS = [
   'cokoladova-granola',
   'bir-base-gravy',
   'butter-chicken',
+  'vinna-klobasa-s-hovezim',
+  'jatrove-knedlicky-na-masle',
 ];
 const MAX_PAGES = 3;
 
