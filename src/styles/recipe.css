@@ -1287,7 +1287,7 @@ html.is-cooking .toast:empty {
   .directions__section {
     position: relative;
     min-height: 3.2em; /* two lines of title beside a one-line step */
-    padding-left: 37mm;
+    padding-left: 36mm;
   }
 
   .directions__section + .directions__section {
@@ -1307,7 +1307,7 @@ html.is-cooking .toast:empty {
   [data-print-title]::after {
     content: attr(data-print-title);
     position: absolute;
-    left: -37mm;
+    left: -36mm;
     top: 0;
     width: 33mm;
     line-height: var(--lh-tight);
