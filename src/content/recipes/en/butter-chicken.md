@@ -3,7 +3,7 @@ title: Butter Chicken
 description: A creamy curry of chicken thighs in a tomato and cream sauce with butter and kasuri methi, cooked the British Indian Restaurant way from ready-made base gravy. The marinated meat cooks straight in the sauce, so the yoghurt from the marinade thickens it. Marinate the chicken for at least an hour, ideally overnight, and make the base gravy ahead.
 cuisine: British Indian
 image: ../../../assets/recipes/butter-chicken.jpg
-imageAlt: "Illustration of butter chicken from above: orange creamy sauce with chicken pieces in a copper bowl, with a swirl of cream and coriander leaves, basmati rice and naan beside it"
+imageAlt: Butter chicken with cream and coriander, with basmati rice and naan in the background
 yield:
   servings: 4
 time:

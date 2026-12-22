@@ -3,7 +3,7 @@ title: Čokoládová granola
 description: Křupavá čokoládová granola s velkými hrudkami, lískovými ořechy a kokosem, postavená na složení granol Šufan a Vilgain, tedy bez vajec a bez přidaného oleje. Hrudky drží rýžový sirup s medem, gel z chia a lněného semínka a rozpuštěná kakaová hmota. Upečený plát nechte aspoň hodinu vychladnout, teprve potom ho nalámejte.
 featured: false
 image: ../../../assets/recipes/cokoladova-granola.jpg
-imageAlt: "Ilustrace čokoládové granoly shora: bílá miska plná tmavých hrudek s lískovými ořechy, kokosem a kousky čokolády, vedle nalámané kusy na pečicím papíře"
+imageAlt: Čokoládová granola s lískovými ořechy na bílém jogurtu s malinami
 yield:
   servings: 16
 time:

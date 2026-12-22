@@ -4,7 +4,7 @@ description: A moist, spiced carrot cake with toasted walnuts, split and filled 
 featured: false
 cuisine: American
 image: ../../../assets/recipes/mrkvovy-dort.jpg
-imageAlt: Illustration of a carrot cake seen from above on a white plate, with white frosting, a ring of walnuts around the edge and twelve marzipan carrots
+imageAlt: A slice of carrot cake with cream cheese frosting, walnuts and a marzipan carrot
 yield:
   servings: 12
 time:

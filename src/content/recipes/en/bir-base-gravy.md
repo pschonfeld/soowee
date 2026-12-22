@@ -4,7 +4,7 @@ description: The smooth onion and vegetable sauce that British Indian Restaurant
 cuisine: British Indian
 byline: Adapted from Misty Ricardo and The Curry Guy
 image: ../../../assets/recipes/bir-base-gravy.jpg
-imageAlt: "Illustration of a pot of smooth orange sauce from above, with a ladle, chopped onion, carrot, a piece of ginger and garlic cloves beside it"
+imageAlt: Smooth orange curry base pouring from a ladle into a pot, with onion and ginger alongside
 yield:
   servings: 20
 time:
