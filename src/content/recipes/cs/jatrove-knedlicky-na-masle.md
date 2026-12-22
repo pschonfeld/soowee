@@ -4,7 +4,7 @@ description: Máslo zjemní výraznou chuť hovězích jater a majoránka knedl�
 featured: false
 cuisine: Česká
 image: ../../../assets/recipes/jatrove-knedlicky-na-masle.jpg
-imageAlt: Ilustrace talíře čirého hovězího vývaru s játrovými knedlíčky, nudlemi, mrkví a pažitkou
+imageAlt: Zlatavý vývar se vlévá do talíře s játrovými knedlíčky a nudlemi
 yield:
   servings: 12
   pieces:

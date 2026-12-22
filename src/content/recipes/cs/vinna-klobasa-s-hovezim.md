@@ -5,7 +5,7 @@ featured: false
 cuisine: Česká
 byline: Vlastní recept inspirovaný řeznictvím Naše maso
 image: ../../../assets/recipes/vinna-klobasa-s-hovezim.jpg
-imageAlt: Na bílém talíři je opečená vinná klobása stočená do šneka. Vedle ní je hořčice a několik krajíců chleba.
+imageAlt: Kuchař drží talíř s opečenou vinnou klobásou s hovězím, chlebem a hořčicí
 yield:
   servings: 6
 time:

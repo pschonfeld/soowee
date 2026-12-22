@@ -4,11 +4,7 @@ description: A long-simmered beef, pork and veal ragù, rich with tomato and mel
 cuisine: Italian
 byline: Adapted from Vincenzo’s Plate
 image: ../../../assets/recipes/bolognese-sauce.jpg
-imageAlt: Pappardelle tossed with a chunky meat ragù and chopped parsley in a dark bowl on a wooden table
-imageCredit:
-  author: Nicholas Grande
-  license: Unsplash License
-  url: https://unsplash.com/photos/pasta-dish-on-black-ceramic-bowl-d9jcPTRD9fo
+imageAlt: A forkful of tagliatelle with Bolognese ragù and grated Parmesan
 source:
   label: Original recipe
   title: "Vincenzo’s Plate: Authentic Bolognese Sauce"

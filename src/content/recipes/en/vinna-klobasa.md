@@ -5,7 +5,7 @@ featured: false
 cuisine: Czech
 byline: Adapted from Roman Vaněk
 image: ../../../assets/recipes/vinna-klobasa.webp
-imageAlt: Golden coiled wine sausage on a white plate with slices of bread and mustard, held by a person wearing a black apron
+imageAlt: A golden coil of Czech wine sausage with potato salad on a blue and white plate
 yield:
   servings: 6
 time:

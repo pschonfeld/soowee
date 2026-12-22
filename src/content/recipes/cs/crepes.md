@@ -4,11 +4,7 @@ description: Tenké a vláčné francouzské palačinky voní po hnědém másle
 featured: false
 cuisine: Francouzská
 image: ../../../assets/recipes/crepes.jpg
-imageAlt: Na bílém talíři leží tenké zlatavé palačinky složené na čtvrtiny. Zdobí je jogurt, mandlové lupínky a jahoda.
-imageCredit:
-  author: Svitlana
-  license: Unsplash License
-  url: https://unsplash.com/photos/a-plate-of-food-0MuOPAOFjrc
+imageAlt: Tenké palačinky s jahodami, džemem a kopečkem smetany
 yield:
   servings: 4
   pieces:

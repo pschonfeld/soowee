@@ -5,11 +5,7 @@ featured: false
 cuisine: Italian
 byline: Adapted from Vincenzo’s Plate
 image: ../../../assets/recipes/tiramisu.jpg
-imageAlt: A slice of tiramisu dusted with cocoa and topped with chocolate shavings, beside a fork
-imageCredit:
-  author: Jay
-  license: Unsplash License
-  url: https://unsplash.com/photos/a-slice-of-tiramisu-cake-with-cocoa-and-chocolate-shavings-Rjc0kwgs1ps
+imageAlt: A slice of tiramisu with layers of ladyfingers and mascarpone, topped with cocoa and chocolate shavings
 source:
   label: Original recipe
   title: "Vincenzo’s Plate: Authentic Tiramisu"

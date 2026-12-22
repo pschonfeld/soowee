@@ -4,11 +4,7 @@ description: A British classic with crisp beer-battered cod, oven chips and crea
 cuisine: British
 byline: Adapted from Gordon Ramsay
 image: ../../../assets/recipes/fish-and-chips.jpg
-imageAlt: Golden battered fish on a bed of chips with a lemon wedge
-imageCredit:
-  author: Matthias Meckel
-  license: CC BY-SA 4.0
-  url: https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg
+imageAlt: A hand squeezing lemon over battered cod, chips and mushy peas
 source:
   label: Original recipe
   title: Classic Beer Battered Fish & Mushy Peas

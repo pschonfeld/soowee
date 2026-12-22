@@ -4,11 +4,7 @@ description: An airy cream of whipped cream and semi-skimmed quark, flavoured on
 featured: false
 cuisine: Czech
 image: ../../../assets/recipes/kakaovy-tvarohovy-krem.jpg
-imageAlt: Two glasses of chocolate cream topped with blackcurrants, redcurrants, a basil leaf and a square of dark chocolate, with more chocolate beside them on a wooden board
-imageCredit:
-  author: Adam Hornyak
-  license: Unsplash License
-  url: https://unsplash.com/photos/two-glasses-filled-with-chocolate-pudding-on-top-of-a-wooden-table-tQJrHa43aFs
+imageAlt: Cocoa quark cream with a bear face made from banana slices and blueberries
 yield:
   servings: 6
 time:
