@@ -258,7 +258,7 @@ function rejectUnknownTokens(source: string): void {
 
 /** A number and the unit after it ("190 °C", "2 minutes") never part at a line end. */
 const NUMBER_UNIT =
-  /(\d)[ \u00a0](°[CF]|%|g|kg|ml|L|l|cm|mm|tsp|tbsp|minutes?|min|hours?|hr|h|seconds?|servings?|lžičk[ay]|lžiček|lžíce|lžic|minut[ay]?|hodin[ay]?|sekund[ay]?|porc[eií]|den|dny|dní)(?![\p{L}\d])/gu;
+  /(\d)[ \u00a0](°[CF]|%|g|kg|ml|L|l|cm|mm|tsp|tbsp|teaspoons?|tablespoons?|minutes?|min|hours?|hr|h|seconds?|days?|weeks?|months?|years?|servings?|lžičk[ay]|lžiček|lžíce|lžící|lžíci|lžícemi|lžic|minut[ay]?|hodin[ay]?|sekund[ay]?|porc[eií]|den|dny|dní|dnů|dnech|týden|týdny|týdnů|měsíc[eů]?|rok[uy]?)(?![\p{L}\d])/gu;
 /** Nor do the two ends of a range ("60-63", "1–2"): a word joiner on each side of the dash keeps the glyphs as written. */
 const NUMBER_RANGE = /(\d)([–-])(?=\d)/g;
 

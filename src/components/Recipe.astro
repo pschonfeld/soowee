@@ -1,6 +1,5 @@
 ---
 import { localePath } from '../lib/url';
-import { render } from 'astro:content';
 import { Image, Picture } from 'astro:assets';
 import Page from './Page.astro';
 import '../styles/recipe.css';
@@ -22,7 +21,8 @@ const r = entry.data;
 const locale = localeOf(Astro.currentLocale);
 const t = strings(locale);
 const other = otherLocale(locale);
-const { Content } = await render(entry);
+// The notes as the content layer rendered them, with amounts kept whole as in the steps.
+const notes = entry.body?.trim() && keepAmountsWhole(entry.rendered!.html);
 const tint = await tintFor(r.image, r.tint);
 const backdrop = await backdropFor(r.image);
 const pageStyle = [
@@ -401,9 +401,9 @@ const icons = {
             </section>
 
             {
-              entry.body?.trim() && (
+              notes && (
                 <section class="prose" aria-label={t.notes}>
-                  <Content />
+                  <Fragment set:html={notes} />
                 </section>
               )
             }

@@ -97,6 +97,12 @@ test('on paper each part of the method hangs its title from its first line, whic
   expect(await reset('.directions__steps')).toEqual(['none']);
 });
 
+test('a number and its unit stay on one line in the notes', async ({ page }) => {
+  await page.goto('/marry-me-chicken-pasta/');
+  await expect(page.locator('.prose')).toContainText('74');
+  expect(await page.locator('.prose').evaluate((el) => el.textContent)).toContain('74\u00a0°C');
+});
+
 test('every printed page is named and numbered at the foot', async ({ page }) => {
   await page.goto('/fish-and-chips/');
   const styles = await page.locator('head style').evaluateAll((els) => els.map((el) => el.textContent));

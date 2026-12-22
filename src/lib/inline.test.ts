@@ -155,6 +155,11 @@ describe('keepAmountsWhole', () => {
     expect(renderInline('Simmer for {simmer:12-15m}, stirring.')).toContain('<span>12\u201315 minutes</span>');
   });
 
+  it('knows the longer units the notes use, in both languages', () => {
+    expect(keepAmountsWhole('Keeps 2 days or 3 months; 1 tablespoon.')).toBe('Keeps 2\u00a0days or 3\u00a0months; 1\u00a0tablespoon.');
+    expect(keepAmountsWhole('Vydrží 2 dny nebo 3 měsíce, do 10 dnů.')).toBe('Vydrží 2\u00a0dny nebo 3\u00a0měsíce, do 10\u00a0dnů.');
+  });
+
   it('leaves words that only start like a unit alone', () => {
     expect(keepAmountsWhole('2 garlic cloves, 3 large eggs, 4 layers')).toBe('2 garlic cloves, 3 large eggs, 4 layers');
   });
