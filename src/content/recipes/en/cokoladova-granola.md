@@ -3,7 +3,7 @@ title: Chocolate Granola
 description: Crunchy chocolate granola in big clusters, with hazelnuts and coconut, built on the ingredient lists of Šufan and Vilgain granolas, so no eggs and no added oil. Rice syrup with honey, a chia and flaxseed gel and melted cocoa mass hold the clusters together. Let the baked slab cool for at least an hour before you break it up.
 featured: false
 image: ../../../assets/recipes/cokoladova-granola.jpg
-imageAlt: "Illustration of chocolate granola from above: a white bowl full of dark clusters with hazelnuts, coconut and chocolate chunks, with broken pieces on baking paper beside it"
+imageAlt: Chocolate granola with hazelnuts on plain yogurt with raspberries
 yield:
   servings: 16
 time:

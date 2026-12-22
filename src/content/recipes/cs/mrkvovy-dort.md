@@ -4,7 +4,7 @@ description: Vláčný mrkvový korpus s opraženými vlašskými ořechy a koř
 featured: false
 cuisine: Americká
 image: ../../../assets/recipes/mrkvovy-dort.jpg
-imageAlt: Ilustrace mrkvového dortu shora na bílém talíři, s bílým krémem, věncem vlašských ořechů po okraji a dvanácti marcipánovými mrkvičkami
+imageAlt: Řez mrkvového dortu s krémem, vlašskými ořechy a marcipánovou mrkvičkou
 yield:
   servings: 12
 time:

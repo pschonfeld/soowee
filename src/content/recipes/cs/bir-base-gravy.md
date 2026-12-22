@@ -4,7 +4,7 @@ description: Hladká cibulovo-zeleninová omáčka, ze které britsko-indické r
 cuisine: Britsko-indická
 byline: Upraveno podle Misty Ricardo a The Curry Guy
 image: ../../../assets/recipes/bir-base-gravy.jpg
-imageAlt: "Ilustrace hrnce s hladkou oranžovou omáčkou shora, vedle naběračka, nakrájená cibule, mrkev, kousek zázvoru a stroužky česneku"
+imageAlt: Z naběračky teče zpět do hrnce hladká oranžová omáčka, vedle leží cibule a zázvor
 yield:
   servings: 20
 time:

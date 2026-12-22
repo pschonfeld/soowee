@@ -3,7 +3,7 @@ title: Butter chicken
 description: Krémové kari z kuřecích stehen v rajčatovo-smetanové omáčce s máslem a kasuri methi, uvařené technikou britsko-indických restaurací z hotové base gravy. Marinované maso se vaří rovnou v omáčce, takže jogurt z marinády ji zahustí. Kuře nechte marinovat aspoň hodinu, ideálně přes noc, a base gravy si uvařte předem.
 cuisine: Britsko-indická
 image: ../../../assets/recipes/butter-chicken.jpg
-imageAlt: "Ilustrace butter chicken shora: oranžová smetanová omáčka s kousky kuřete v měděné misce, s kapkou smetany a lístky koriandru, vedle rýže basmati a naan"
+imageAlt: Butter chicken se smetanou a koriandrem, v pozadí rýže basmati a naan
 yield:
   servings: 4
 time:
