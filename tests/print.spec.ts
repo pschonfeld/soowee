@@ -90,6 +90,11 @@ test('on paper each part of the method hangs its title from its first line, whic
     expect(part.first).toBe(true);
     expect(part.breakInside).toEqual(['avoid']);
   }
+  // The steps are numbered in one run: only the list of parts starts the counter.
+  const reset = (selector: string) =>
+    page.locator(selector).evaluateAll((els) => [...new Set(els.map((el) => getComputedStyle(el).counterReset))]);
+  expect(await reset('.directions__sections')).toEqual(['step 0']);
+  expect(await reset('.directions__steps')).toEqual(['none']);
 });
 
 test.describe('pages per recipe', () => {

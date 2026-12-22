@@ -1044,8 +1044,18 @@ html.is-cooking .toast:empty {
    get empty boxes to tick in pencil; steps get numbers. Nothing rests on colour: a tip says "Tip:", the heat line
    has a frame. ⌘P / Ctrl+P and the menu's Print give the same page. Tokens and chrome: Print in global.css. */
 @media print {
+  /* Page numbers, so loose sheets go back in order. A browser without margin boxes (Firefox, Safari before 18.2)
+     leaves them out. The margin does not inherit from the page: tokens do not reach it. */
   @page {
     margin: 10mm 12mm;
+
+    @bottom-right {
+      content: counter(page) ' / ' counter(pages);
+      padding-top: 2mm;
+      vertical-align: top;
+      color: #333;
+      font: 7.7pt -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
   }
 
   .hero__backdrop,
@@ -1318,7 +1328,8 @@ html.is-cooking .toast:empty {
     margin-left: -0.75pt; /* its frame: in line with the titles that hang from a step */
   }
 
-  .directions__steps {
+  /* One run of numbers through the whole method: "step 7" names one step, whatever part it is in. */
+  .directions__sections {
     counter-reset: step;
   }
 
@@ -1329,7 +1340,7 @@ html.is-cooking .toast:empty {
 
   .directions__steps > li {
     position: relative;
-    padding-left: 1.5rem;
+    padding-left: 2.1rem; /* room for two digits */
     counter-increment: step;
     break-inside: avoid;
   }
@@ -1339,6 +1350,7 @@ html.is-cooking .toast:empty {
     position: absolute;
     left: 0;
     font-weight: 700;
+    font-variant-numeric: tabular-nums;
   }
 
   .heat,
