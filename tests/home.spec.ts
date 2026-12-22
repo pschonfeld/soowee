@@ -193,12 +193,15 @@ test('has no horizontal overflow', async ({ page }) => {
   expect(overflow).toBeLessThanOrEqual(0);
 });
 
-test('photo credits live on the recipe page each item links to', async ({ page }) => {
-  await expect(page.locator('.footer')).not.toContainText('Photo');
-  // Fish & Chips is CC BY-SA 4.0: attributed on the page its item links to.
+test('Fish & Chips keeps the recipe source without crediting the replaced photo', async ({ page }) => {
+  await expect(page.locator('.footer')).not.toContainText('Photo:');
   await page.locator('.item[data-slug="fish-and-chips"] a').click();
-  await expect(page.locator('.footer').getByRole('link', { name: 'Matthias Meckel' })).toBeVisible();
-  await expect(page.locator('.footer')).toContainText('CC BY-SA 4.0');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fish & Chips');
+  const footer = page.locator('.footer');
+  await expect(footer).toBeVisible();
+  await expect(footer).not.toContainText('Matthias Meckel');
+  await expect(footer).not.toContainText('CC BY-SA 4.0');
+  await expect(page.locator('.prose a[href*="gordonramsayrestaurants.com/recipes/"]')).toContainText('Gordon Ramsay');
 });
 
 for (const scheme of ['light', 'dark'] as const) {
