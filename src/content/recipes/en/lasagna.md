@@ -5,11 +5,7 @@ featured: true
 cuisine: Italian
 byline: Adapted from Vincenzo’s Plate
 image: ../../../assets/recipes/lasagna.jpg
-imageAlt: Freshly baked lasagna in a dark baking dish, topped with a basil leaf
-imageCredit:
-  author: Clare Andrews
-  license: Unsplash License
-  url: https://unsplash.com/photos/freshly-baked-lasagna-with-a-basil-leaf-garnish-rBhXooUziZc
+imageAlt: Golden baked lasagne topped with basil, with bread and salad alongside
 source:
   label: Original recipe
   title: "Vincenzo’s Plate: Beef Lasagna"

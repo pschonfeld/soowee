@@ -7,7 +7,11 @@ permissions:
 jobs:
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [iphone-webkit, ipad-webkit, mac-webkit, desktop-chromium, android-chromium]
     steps:
       - uses: actions/checkout@v7
         with:
@@ -17,5 +21,5 @@ jobs:
         with:
           node-version: 24
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec playwright install --with-deps chromium
-      - run: pnpm test:unit && pnpm build && pnpm exec playwright test --project=android-chromium
+      - run: pnpm exec playwright install --with-deps chromium webkit
+      - run: pnpm test:unit && pnpm build && pnpm exec playwright test --project=${{ matrix.project }}

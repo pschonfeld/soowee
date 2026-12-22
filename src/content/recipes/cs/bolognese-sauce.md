@@ -4,11 +4,7 @@ description: Boloňské ragù z hovězího, vepřového a telecího masa má vý
 cuisine: Italská
 byline: Upraveno podle Vincenzo’s Plate
 image: ../../../assets/recipes/bolognese-sauce.jpg
-imageAlt: Pappardelle s hustým masovým ragù a nasekanou petrželkou v tmavé míse na dřevěném stole
-imageCredit:
-  author: Nicholas Grande
-  license: Unsplash License
-  url: https://unsplash.com/photos/pasta-dish-on-black-ceramic-bowl-d9jcPTRD9fo
+imageAlt: Vidlička s tagliatelle, boloňským ragù a strouhaným parmazánem nad talířem
 source:
   label: Původní recept
   title: "Vincenzo’s Plate: Authentic Bolognese Sauce"

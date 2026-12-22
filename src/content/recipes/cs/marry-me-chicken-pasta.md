@@ -3,11 +3,7 @@ title: Těstoviny Marry Me Chicken
 description: Opečená kuřecí stehna se dodusí ve smetanové omáčce s vývarem, sušenými rajčaty a sýrem Parmigiano Reggiano. Nakonec do ní přímo v pánvi vmícháte vaječné tagliatelle.
 cuisine: Italsko-americká
 image: ../../../assets/recipes/marry-me-chicken-pasta.jpg
-imageAlt: Tagliatelle s kuřecím masem v krémové omáčce, posypané petrželkou a strouhaným sýrem Parmigiano Reggiano, v šedé skvrnité misce na bílém mramoru
-imageCredit:
-  author: Sama Hosseini
-  license: Unsplash License
-  url: https://unsplash.com/photos/pasta-dish-on-white-ceramic-bowl-wTBGTwHlf0c
+imageAlt: Pánev tagliatelle s kuřecím masem, sušenými rajčaty a bazalkou ve smetanové omáčce
 yield:
   servings: 4
 time:

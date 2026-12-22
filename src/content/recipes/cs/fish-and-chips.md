@@ -4,11 +4,7 @@ description: Křupavá treska v pivním těstíčku, hranolky z trouby a jemné 
 cuisine: Britská
 byline: Upraveno podle Gordona Ramsayho
 image: ../../../assets/recipes/fish-and-chips.jpg
-imageAlt: Filet v dozlatova usmaženém těstíčku na hranolcích s měsíčkem citronu
-imageCredit:
-  author: Matthias Meckel
-  license: CC BY-SA 4.0
-  url: https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg
+imageAlt: Ruka vymačkává citron nad smaženou treskou s hranolky a hráškovým pyré
 source:
   label: Původní recept
   title: Classic Beer Battered Fish & Mushy Peas

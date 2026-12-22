@@ -5,11 +5,7 @@ featured: true
 cuisine: Italská
 byline: Upraveno podle Vincenzo’s Plate
 image: ../../../assets/recipes/lasagna.jpg
-imageAlt: Čerstvě upečené lasagne v tmavé zapékací míse. Navrchu je lístek bazalky.
-imageCredit:
-  author: Clare Andrews
-  license: Unsplash License
-  url: https://unsplash.com/photos/freshly-baked-lasagna-with-a-basil-leaf-garnish-rBhXooUziZc
+imageAlt: Pekáč zlatavých lasagní s bazalkou, vedle pečivo a zeleninový salát
 source:
   label: Původní recept
   title: "Vincenzo’s Plate: Beef Lasagna"
