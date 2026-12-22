@@ -56,9 +56,7 @@ for (const scheme of ['light', 'dark'] as const) {
         body: css('body').backgroundColor,
         title: css('h1').color,
         step: css('.directions__steps p').color,
-        source: css('.story__title').color,
-        sourceShadow: css('.story').boxShadow,
-        photos: visible('.hero__media, .hero__backdrop, .story img').length,
+        photos: visible('.hero__media, .hero__backdrop, .story').length,
         controls: visible('button, a.btn, .segmented, .footer').length,
         tipLabel: visible('.tip .sr-only').length > 0,
       };
@@ -66,13 +64,51 @@ for (const scheme of ['light', 'dark'] as const) {
     expect(look.body).toMatch(/^rgba?\(255, 255, 255|^rgba\(0, 0, 0, 0\)/);
     expect(look.title).toBe('rgb(0, 0, 0)');
     expect(look.step).toBe('rgb(0, 0, 0)');
-    expect(look.source).toBe('rgb(0, 0, 0)');
-    expect(look.sourceShadow).toBe('none');
     expect(look.photos).toBe(0);
     expect(look.controls).toBe(0);
     expect(look.tipLabel).toBe(true);
   });
 }
+
+test('on paper each part of the method hangs its title from its first line, which never splits', async ({ page }) => {
+  await page.goto('/fish-and-chips/');
+  await page.emulateMedia({ media: 'print' });
+  const parts = await page.locator('.directions__section').evaluateAll((sections) =>
+    sections.map((section) => {
+      const hung = [...section.querySelectorAll<HTMLElement>('[data-print-title]')];
+      return {
+        title: section.querySelector('h3')!.textContent!.trim(),
+        printed: hung.map((el) => el.dataset.printTitle),
+        first: section.querySelector('.heat, .directions__steps > li') === hung[0],
+        breakInside: hung.map((el) => getComputedStyle(el).breakInside),
+      };
+    }),
+  );
+  expect(parts.length).toBeGreaterThan(1);
+  for (const part of parts) {
+    expect(part.printed).toEqual([part.title]);
+    expect(part.first).toBe(true);
+    expect(part.breakInside).toEqual(['avoid']);
+  }
+  // The steps are numbered in one run: only the list of parts starts the counter.
+  const reset = (selector: string) =>
+    page.locator(selector).evaluateAll((els) => [...new Set(els.map((el) => getComputedStyle(el).counterReset))]);
+  expect(await reset('.directions__sections')).toEqual(['step 0']);
+  expect(await reset('.directions__steps')).toEqual(['none']);
+});
+
+test('a number and its unit stay on one line in the notes', async ({ page }) => {
+  await page.goto('/marry-me-chicken-pasta/');
+  await expect(page.locator('.prose')).toContainText('74');
+  expect(await page.locator('.prose').evaluate((el) => el.textContent)).toContain('74\u00a0°C');
+});
+
+test('every printed page is named and numbered at the foot', async ({ page }) => {
+  await page.goto('/fish-and-chips/');
+  const styles = await page.locator('head style').evaluateAll((els) => els.map((el) => el.textContent));
+  const foot = styles.find((css) => css?.includes('@bottom-right{content'));
+  expect(foot).toContain('content:"Fish & Chips · " counter(page) " / " counter(pages)');
+});
 
 test.describe('pages per recipe', () => {
   // page.pdf() is Chromium only; one desktop project is enough, the layout does not depend on the window.
