@@ -453,7 +453,7 @@
   text-wrap: balance;
 }
 
-.section-head + .group-label {
+.section-head + .ingredient-group > .group-label {
   margin-top: 0;
 }
 
@@ -1036,8 +1036,10 @@ html.is-cooking .toast:empty {
 }
 
 /* ───────────── Print ─────────────
-   For the kitchen counter, on a black-and-white printer, in as few sheets as it takes: a compact header, then the
-   ingredients in a narrow left column beside the method, as in a printed cookbook. No photo (on a mono printer it
+   For the kitchen counter, on a black-and-white printer, in as few sheets as it takes. One reading order from top to
+   bottom: a compact header, what to get ready (ingredients, then equipment, in two columns), the method, the
+   notes. Each part of the method has its title in the left margin,
+   so a cook finds their place at a glance and the lines of the steps stay a comfortable length. No photo (on a mono printer it
    is a grey block that costs the most toner) and no controls. Quantities print as scaled on screen. Ingredients
    get empty boxes to tick in pencil; steps get numbers. Nothing rests on colour: a tip says "Tip:", the heat line
    has a frame. ⌘P / Ctrl+P and the menu's Print give the same page. Tokens and chrome: Print in global.css. */
@@ -1049,9 +1051,10 @@ html.is-cooking .toast:empty {
   .hero__backdrop,
   .hero__media,
   .lede,
-  .story img,
-  .story .icon,
+  .hero .story, /* the byline above names the source, the Source note at the end has it in full */
   .ingredient .icon,
+  .tip .icon, /* the bar and the word "Tip:" are enough */
+  .ingredients .section-sub:has([data-yield]), /* the header says it a few lines above */
   .cook,
   .hud,
   .scale {
@@ -1094,9 +1097,7 @@ html.is-cooking .toast:empty {
   .eyebrow,
   .byline,
   .meta dt,
-  .meta__wait,
-  .story__label,
-  .story .icon {
+  .meta__wait {
     color: var(--text-secondary);
   }
 
@@ -1116,8 +1117,8 @@ html.is-cooking .toast:empty {
     gap: var(--s-2);
   }
 
-  .meta dd {
-    margin-top: 0;
+  .meta dt {
+    font-size: var(--text-footnote);
   }
 
   .meta > div + div {
@@ -1125,6 +1126,7 @@ html.is-cooking .toast:empty {
   }
 
   .meta dd {
+    margin-top: 0;
     font-size: var(--text-body);
     font-weight: 600;
   }
@@ -1134,50 +1136,49 @@ html.is-cooking .toast:empty {
     margin-left: var(--s-1);
   }
 
-  /* The source, as a line of text. Two classes: beats the glass in global.css, which comes later in the page. */
-  .hero .story {
-    display: block;
-    min-height: 0;
-    margin-top: var(--s-2);
-    padding: 0;
-    color: var(--text);
-    background: none;
-    box-shadow: none;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
-    text-decoration: none;
-  }
-
-  .story__text {
-    display: flex;
-    gap: var(--s-2);
-    align-items: baseline;
-  }
-
-  .story__title {
-    display: inline;
-    font-size: var(--text-subhead);
-  }
-
-  /* Two columns that may run onto the next sheet. Floats, not the screen's grid: WebKit (Safari, iOS) does not
-     carry grid items across a page break reliably, and floats it does. */
   .sheet {
-    display: flow-root;
+    display: block;
     max-width: none;
     padding: var(--s-4) 0 0;
   }
 
-  .sheet > :first-child {
-    float: left;
-    width: 32%;
-  }
-
-  .sheet > :last-child {
-    margin-left: calc(32% + 7mm);
+  .directions {
+    margin-top: var(--s-5);
   }
 
   .section-head {
+    display: block;
     margin-bottom: var(--s-2);
+  }
+
+  /* A heading never ends a sheet without the start of its text. Safari ignores break-after: avoid (global.css), so
+     each heading also reserves room below itself: an unbreakable box that the text then overlaps. */
+  .directions .section-head {
+    --reserve: 12rem;
+  }
+
+  .prose h2 {
+    --reserve: 5rem;
+  }
+
+  /* Two lines, for a title in the margin that is taller than its one-line step. */
+  .directions__section {
+    --reserve: 3rem;
+  }
+
+  .directions .section-head,
+  .prose h2 {
+    break-inside: avoid;
+  }
+
+  .directions .section-head::after,
+  .directions__section::before,
+  .prose h2::after {
+    content: '';
+    display: block;
+    break-inside: avoid;
+    height: var(--reserve);
+    margin-bottom: calc(-1 * var(--reserve));
   }
 
   .section-title {
@@ -1186,26 +1187,43 @@ html.is-cooking .toast:empty {
 
   .section-sub {
     margin-top: 0;
-    font-size: var(--text-footnote);
+    font-size: var(--text-subhead);
   }
 
-  /* Ingredients: one tight line each, an empty box to tick. */
+  /* Ingredients: one tight line each, an empty box to tick, in two columns. A named group stays in one
+     piece unless it is long: then it fills both columns, or it would leave the second one empty. */
   .ingredients {
     container-type: normal; /* the narrow-card layout (container query above) is for enlarged text on phones */
   }
 
-  .group-label {
-    margin: var(--s-4) 0 var(--s-1);
+  .ingredients,
+  .equipment ul,
+  .prose {
+    columns: 2;
+    column-gap: 8mm;
+  }
+
+  .ingredients .section-head {
+    column-span: all;
+  }
+
+  /* Space below a group, not above its label: both columns start on the same line. */
+  .ingredient-group {
+    margin-bottom: var(--s-3);
+  }
+
+  .ingredients .ingredient-group > .group-label {
+    margin: 0;
+    padding: var(--s-1) 0; /* as tall as an item, so the two columns share their lines */
+    font-size: var(--text-subhead);
+    line-height: calc(1rem * var(--lh-tight));
     color: var(--text);
   }
 
-  /* A group may continue on the next sheet (pushing it whole leaves a gap), but its label stays with it, and a
-     single line never sits alone at either end. */
-  .group-label {
-    break-after: avoid;
-  }
-
-  .ingredients li {
+  .ingredient-group:not(:has(li:nth-child(9))),
+  .ingredients li,
+  .equipment,
+  .equipment li {
     break-inside: avoid;
   }
 
@@ -1219,7 +1237,7 @@ html.is-cooking .toast:empty {
     min-height: 0;
     padding: var(--s-1) 0;
     border-radius: 0;
-    font-size: var(--text-subhead);
+    font-size: 1rem;
   }
 
   .ingredient {
@@ -1243,25 +1261,61 @@ html.is-cooking .toast:empty {
   }
 
   .equipment {
-    margin-top: var(--s-6);
+    margin-top: var(--s-4);
+  }
+
+  .equipment li {
+    padding-left: 0.9em;
+    text-indent: -0.9em;
   }
 
   .equipment li::before {
     content: '– ';
   }
 
-  /* Directions: numbered steps, kept whole on one sheet. */
+  /* Directions: numbered steps, kept whole on one sheet, beside the title of their part. */
+  .directions__section {
+    position: relative;
+    min-height: 3.2em; /* two lines of title beside a one-line step */
+    padding-left: 37mm;
+  }
+
   .directions__section + .directions__section {
     margin-top: var(--s-5);
   }
 
+  /* The title hangs from the first thing in its part (a step, or the heat line), which never splits: no browser can
+     leave the title behind on the previous sheet, as it could with the heading itself. */
   .directions__title {
+    display: none;
+  }
+
+  [data-print-title] {
+    position: relative;
+  }
+
+  [data-print-title]::after {
+    content: attr(data-print-title);
+    position: absolute;
+    left: -37mm;
+    top: 0;
+    width: 33mm;
+    line-height: var(--lh-tight);
     font-size: var(--text-body);
     font-weight: 700;
+    text-wrap: balance;
   }
 
   .directions__title + * {
-    margin-top: var(--s-2);
+    margin-top: 0;
+  }
+
+  .heat {
+    break-after: avoid;
+  }
+
+  .heat::after {
+    margin-left: -0.75pt; /* its frame: in line with the titles that hang from a step */
   }
 
   .directions__steps {
@@ -1270,7 +1324,7 @@ html.is-cooking .toast:empty {
 
   .heat + .directions__steps,
   .directions__steps > li + li {
-    margin-top: var(--s-2);
+    margin-top: 0.6rem;
   }
 
   .directions__steps > li {
@@ -1300,10 +1354,11 @@ html.is-cooking .toast:empty {
   }
 
   .tip {
-    margin-top: var(--s-1-5);
+    margin-top: var(--s-1);
     padding-block: 0;
     border-left: 1.5pt solid #000;
-    font-size: var(--text-footnote);
+    font-size: var(--text-subhead);
+    line-height: var(--lh-tight);
   }
 
   /* The "Tip:" read to screen readers is the cue on paper too, where the bulb alone would be easy to miss. */
@@ -1337,6 +1392,11 @@ html.is-cooking .toast:empty {
     margin-top: var(--s-1-5);
   }
 
+  /* A note stays whole, unless it holds a list of its own. */
+  .prose li:not(:has(li)) {
+    break-inside: avoid;
+  }
+
   /* Widows and orphans for lists: no item alone at the top or bottom of a sheet (a whole sheet for "Milk: milk"). */
   .prose li:nth-child(2),
   .prose li:last-child {
@@ -1345,17 +1405,16 @@ html.is-cooking .toast:empty {
 
   .prose a[href^='http']::after {
     content: ' (' attr(href) ')';
-    font-size: var(--text-caption);
+    font-size: var(--text-footnote);
     color: var(--text-secondary);
   }
 
   .print-url {
     display: block;
-    clear: both;
-    margin-top: var(--s-6);
-    padding-top: var(--s-2);
+    margin-top: var(--s-4);
+    padding-top: var(--s-1-5);
     border-top: 0.5pt solid var(--separator);
-    font-size: var(--text-caption);
+    font-size: var(--text-footnote);
     color: var(--text-secondary);
   }
 }

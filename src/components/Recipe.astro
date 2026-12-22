@@ -280,7 +280,7 @@ const icons = {
 
               {
                 r.ingredients.map((group) => (
-                  <>
+                  <div class={group.group && 'ingredient-group'}>
                     {group.group && <h3 class="group-label">{group.group}</h3>}
                     <ul>
                       {group.items.map((item) => (
@@ -316,7 +316,7 @@ const icons = {
                         </li>
                       ))}
                     </ul>
-                  </>
+                  </div>
                 ))
               }
             </section>
@@ -361,9 +361,10 @@ const icons = {
                 {
                   sections.map((section) => (
                     <li class="directions__section" data-section={section.title}>
+                      {/* On paper the title hangs from the first step instead: data-print-title (Print in recipe.css). */}
                       <h3 class="directions__title">{section.title}</h3>
                       {section.heat && (
-                        <p class="heat">
+                        <p class="heat" data-print-title={section.title}>
                           <svg class="icon" viewBox="0 0 18 18" aria-hidden="true">
                             <path d={icons.heat} />
                           </svg>
@@ -371,8 +372,8 @@ const icons = {
                         </p>
                       )}
                       <ol class="directions__steps" role="list">
-                        {section.steps.map((step) => (
-                          <li>
+                        {section.steps.map((step, i) => (
+                          <li data-print-title={i === 0 && !section.heat ? section.title : undefined}>
                             <p set:html={inline(step.text)} />
                             {step.tips.map((tip) => (
                               <p class="tip">
