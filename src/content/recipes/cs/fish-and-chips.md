@@ -1,10 +1,10 @@
 ---
 title: Fish & Chips
-description: Klasické britské jídlo s křupavou treskou v pivním těstíčku, hranolkami z trouby a jemným hrášovým pyré.
+description: Křupavá treska v pivním těstíčku, hranolky z trouby a jemné hráškové pyré. Těstíčko umíchejte až těsně před smažením, aby zůstalo lehké a nadýchané.
 cuisine: Britská
 byline: Upraveno podle Gordona Ramsayho
 image: ../../../assets/recipes/fish-and-chips.jpg
-imageAlt: Zlatavě obalená ryba na hranolcích s měsíčkem citronu
+imageAlt: Filet v dozlatova usmaženém těstíčku na hranolcích s měsíčkem citronu
 imageCredit:
   author: Matthias Meckel
   license: CC BY-SA 4.0
@@ -49,9 +49,9 @@ ingredients:
       - { qty: 1, name: citron, plural: { few: citrony, many: citronu, other: citronů }, note: "na měsíčky" }
       - { qty: 4, unit: tbsp, name: sladového octa }
 equipment:
-  - { name: Těžký hrnec s tlustým dnem, note: "5 l" }
-  - { name: Smažicí teploměr, note: s klipem na okraj hrnce }
-  - { name: Zapichovací teploměr, note: na ryby }
+  - { name: Těžký hrnec se silným dnem, note: "5 l" }
+  - { name: Teploměr na smažení, note: s klipem na okraj hrnce }
+  - { name: Vpichový teploměr, note: na ryby }
   - Dlouhé kleště
   - Děrovaná naběračka
   - { name: Dva plechy, note: na hranolky }
@@ -63,52 +63,52 @@ directions:
   - title: Zahřejte troubu a olej
     heat: "Troubu předehřejte podle návodu na obalu hranolků, obvykle na **220 °C**, při horkovzdušném ohřevu na **200 °C**."
     steps:
-      - "Těžký hrnec s {2.5 L slunečnicového nebo řepkového oleje} postavte na středně silný oheň a ke stěně hrnce připněte teploměr na smažení. Olej se zahřeje na 180 °C asi za 15–20 minut. Pak oheň ztlumte, aby olej teplotu udržel."
+      - Do těžkého hrnce nalijte {2.5 L slunečnicového nebo řepkového oleje}. Na okraj připněte teploměr na smažení. Na středně silném ohni se olej zahřeje na 180 °C za cca 15–20 minut. Pak zmírněte ohřev tak, aby se teplota oleje neměnila.
       - tip: "Od oleje neodcházejte a nenechte do něj kápnout vodu. Začne-li kouřit, vypněte ohřev. Vzplane-li, přikryjte hrnec poklicí. Hořící olej nikdy nehaste vodou."
-  - title: Připravte hrášové pyré
+  - title: Připravte hráškové pyré
     steps:
       - "V rendlíku přiveďte k varu {1 L vody}, přidejte {hrášek|hrášku} a vařte {timer:2-3m}, až bude měkký a svěže zelený."
-      - "Stranou odlijte {100 ml} vody z vaření, hrášek pak děrovanou naběračkou přendejte do mixéru."
-      - "Hrášek rozmixujte s {50 g másla}, {3 g mořské soli} a {2 tsp citronové šťávy}. Vodu z vaření přilévejte po lžících, až bude pyré husté a půjde nabírat lžící. Víko mixéru nechte lehce pootevřené a přidržte na něm utěrku, horká směs vytváří tlak."
-      - "Ochutnejte a podle potřeby dochuťte solí a citronovou šťávou. Vodu z rendlíku vylijte do dřezu, pyré vyškrábněte zpět do rendlíku a přikryjte ho poklicí."
+      - Dejte si stranou {100 ml} vody z vaření. Hrášek přendejte děrovanou naběračkou do mixéru.
+      - Hrášek rozmixujte s {50 g másla}, {3 g mořské soli} a {2 tsp citronové šťávy}. Víko mixéru nechte pootevřené, aby mohla unikat pára, a přidržujte ho přes utěrku. Vodu z vaření přidávejte po lžících. Pyré má být husté, ale mělo by se dát snadno nabrat lžící.
+      - Pyré ochutnejte a podle potřeby přidejte sůl a citronovou šťávu. Z rendlíku vylijte zbylou vodu, vraťte do něj pyré a přiklopte ho.
   - title: Připravte rybu
     steps:
-      - "Osušte důkladně {filety z tresky} papírovou kuchyňskou utěrkou a nechte je v lednici až do obalování."
+      - "{Filety z tresky} důkladně osušte papírovou kuchyňskou utěrkou a až do obalování je nechte v lednici."
       - "Ve velké míse metlou promíchejte {120 g hladké mouky}, {100 g rýžové mouky}, {1 tsp prášku do pečiva}, {1 tsp cukru} a {3 g mořské soli}."
-  - title: Začněte s hranolky a těstem
-    heat: "Zkontrolujte, že teplota {oleje} je **180 °C**."
+  - title: Dejte péct hranolky a umíchejte těstíčko
+    heat: Zkontrolujte, že má {olej|oleje} **180 °C**.
     steps:
-      - "Na dva plechy rozprostřete v jedné vrstvě {800 g mražených hranolků do trouby} a dejte je péct na {bake:20-25m}, případně podle návodu na obalu. Budou-li hotové dřív než ryba, troubu vypněte a nechte je uvnitř."
-      - "Do suché směsi vlijte {170 ml piva} a {60 ml perlivé vody} a metlou jen krátce zamíchejte. Těsto má obalit hřbet lžíce a být o něco hustší než smetana na vaření. Pár drobných hrudek nevadí. Zbytek perlivé vody nechte v lednici."
-      - tip: "Těsto míchejte až teď. Díky chladu a bublinkám bude obal lehký."
+      - Rozložte {800 g mražených hranolků do trouby} v jedné vrstvě na dva plechy. Pečte {bake:20-25m} nebo podle návodu na obalu. Pokud budou hranolky hotové dřív než ryba, troubu vypněte a nechte je uvnitř.
+      - Do suché směsi přilijte {170 ml piva} a {60 ml perlivé vody}. Krátce promíchejte metlou. Těstíčko má být o něco hustší než smetana na vaření a mělo by ulpět na hřbetu lžíce. Pár drobných hrudek nevadí. Zbytek perlivé vody nechte v lednici.
+      - tip: Díky studenému pivu a bublinkám z perlivé vody bude těstíčko nadýchané. Kdybyste ho nechali stát, bublinky by vyprchaly.
   - title: Usmažte první dva filety
     steps:
-      - "Na talíř nasypte {40 g hladké mouky}. Osolte 2 filety polovinou ze {3 g mořské soli}, obalte je v mouce a přebytek setřeste. Pak je ponořte do těsta a nechte z nich přebytek okapat."
+      - Na talíř nasypte {40 g hladké mouky}. Z odměřených {3 g mořské soli} použijte polovinu na první 2 filety. Obalte je v mouce, přebytečnou mouku setřeste a filety ponořte do těstíčka. Nechte je krátce okapat.
       - "Každý filet uchopte kleštěmi za jeden konec a spusťte ho do oleje směrem od sebe. Několik sekund ho podržte, aby se nepřichytil ke dnu. Mírně zesilte ohřev, aby se olej udržel kolem 180 °C."
-      - "Smažte {timer:6-8m} a v polovině doby jednou obraťte kleštěmi. Obal má být sytě zlatý."
-      - "Rybu vyndejte na mřížku, ne na papírovou utěrku, na které by se spodní strana zapařila."
-      - "Zapíchněte do středu filetu zapichovací teploměr. Má ukazovat 60–63 °C. Je-li teplota nižší, vraťte filet do oleje ještě na minutu. Osolte špetkou z {2 g vločkové mořské soli}."
+      - Filety smažte {timer:6-8m}. V polovině smažení je kleštěmi obraťte. Těstíčko by mělo být z obou stran sytě zlaté.
+      - Usmažené filety přendejte na mřížku. Na papírové utěrce by se zespodu zapařily.
+      - Vpichovým teploměrem změřte teplotu uprostřed filetu. Měla by dosáhnout 60–63 °C. Je-li nižší, vraťte filet ještě na minutu do oleje. Z připravených {2 g vločkové mořské soli} odeberte špetku a rybu osolte.
       - tip: "Treska zbělí a začne se rozpadat na plátky zhruba při 60 °C. Za bezpečnou se obvykle považuje teplota 63 °C, proto pro děti, těhotné ženy a lidi s oslabenou imunitou volte horní hranici."
-  - title: Usmažte druhou dvojici
+  - title: Usmažte zbývající filety
     steps:
-      - "Olej se na 180 °C vrátí asi za 2–3 minuty. Mezitím obraťte hranolky a do těsta zašlehejte odložených {40 ml perlivé vody}, aby zase šumělo."
-      - "Zbylé 2 filety osolte zbylou polovinou soli, obalte je v mouce a v těstě stejně jako první dva, spusťte je do oleje a smažte {timer:6-8m}. Pak jim změřte teplotu a osolte je jako první dva."
+      - Nechte olej znovu zahřát na 180 °C. Potrvá to cca 2–3 minuty. Mezitím obraťte hranolky a do těstíčka krátce zašlehejte zbylých {40 ml perlivé vody}.
+      - Zbývající 2 filety osolte druhou polovinou soli. Stejně jako první dva je obalte v mouce a těstíčku, vložte do oleje a smažte {timer:6-8m}. Opět zkontrolujte teplotu uvnitř masa a rybu osolte.
       - "Mezitím pyré ohřejte na mírném ohni. Pokud zhoustlo, zřeďte ho troškou vody."
-      - "Jakmile bude druhá dvojice na mřížce a olej bude mít opět 180 °C, vraťte první dva filety do oleje na {timer:1-2m}. Obal opět zkřupavěje a ryba se prohřeje. Pak je vyndejte na mřížku."
+      - Jakmile druhou várku filetů přendáte na mřížku, nechte olej znovu zahřát na 180 °C. První dva filety do něj vraťte na {timer:1-2m}, aby se prohřály a těstíčko bylo opět křupavé. Pak je přendejte na mřížku.
       - "Vypněte ohřev a hrnec s olejem nechte stát na místě, dokud úplně nevychladne."
   - title: Podávejte
     steps:
       - "Hranolky vyndejte z trouby a osolte je {4 g vločkové mořské soli}."
-      - "Rybu s hranolky ihned podávejte s pyré, s měsíčky {citronu} a se {sladovým octem|sladového octa}."
+      - Rybu s hranolky podávejte hned. Přidejte hráškové pyré, měsíčky {citronu} a {sladový ocet|sladového octa}.
 ---
 
 ## Poznámky šéfkuchaře
 
-- **Studené a šumivé těsto:** Těsto umíchejte až ve chvíli, kdy je olej připravený. Studená tekutina a bublinky z perlivé vody dělají obal lehký, v odleženém těstě by bublinky vyprchaly. Hrudky nevadí, přílišným mícháním by těsto ztuhlo.
-- **Suchá ryba:** Tresku před solením a obalováním osušte. Vlhkost na povrchu se pod obalem vypařuje a obal pak ujíždí.
-- **Teplota oleje:** Každá vložená dávka teplotu oleje sníží. Smažte po malých dávkách a počkejte, až se olej zase zahřeje. V příliš studeném oleji bude ryba mastná a bledá, v příliš horkém obal ztmavne a spálí se dřív, než se ryba propeče.
-- **Skladování:** Vychladlý olej přecedťte jemným sítkem a uchovejte v uzavřené nádobě na další smažení.
-- **Podávání:** Pro pravý britský zážitek podávejte rybu s hranolky, hrášovým pyré, šťávou z citronu a trochou sladového octa.
+- **Pivní těstíčko:** Pivo i perlivou vodu nechte v lednici až do chvíle, kdy je olej rozpálený. Těstíčko míchejte jen krátce, aby z něj nevyprchaly bublinky. Pár hrudek nevadí.
+- **Osušení ryby:** Tresku před solením a obalováním osušte. Voda na povrchu ryby se při smažení mění v páru a těstíčko se pak odlupuje.
+- **Teplota oleje:** Po každé várce nechte olej znovu rozehřát. Když do něj vložíte příliš mnoho ryby najednou, olej rychle zchladne a těstíčko zůstane bledé a nasákne tukem. V příliš horkém oleji se zase spálí dřív, než se ryba propeče.
+- **Skladování:** Vychladlý olej přeceďte přes jemné sítko a uchovejte v uzavřené nádobě na další smažení.
+- **Podávání:** Po britsku podávejte rybu s hranolky a hráškovým pyré. Na stůl dejte i citron a sladový ocet.
 - Jako volitelný doplněk se hodí tatarská omáčka.
 
 ## Alergeny
@@ -117,7 +117,7 @@ directions:
 - **Ryby:** treska. Dbejte na to, aby při přípravě nedošlo ke křížové kontaminaci.
 - **Mléko:** máslo v hrášovém pyré. Pro bezmléčnou verzi použijte rostlinné máslo.
 - **Alkohol:** pivo v těstě. Kdo se alkoholu vyhýbá, použije nealkoholické pivo.
-- **Smažicí olej:** pokud olej používáte opakovaně nebo je sdílený, ověřte, že se v něm nesmažily jiné potraviny s alergeny, například korýši, aby nedošlo ke křížové kontaminaci.
+- **Smažicí olej:** pokud olej používáte opakovaně, ověřte si, zda se v něm dříve nesmažily potraviny obsahující další alergeny, například korýši.
 
 ## Zdroj
 

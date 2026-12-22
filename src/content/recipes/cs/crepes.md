@@ -1,10 +1,10 @@
 ---
 title: Palačinky
-description: Tenké a vláčné francouzské palačinky s vůní hnědého másla. Cukru je v těstě jen trochu a na slanou verzi ho můžete vynechat. Těsto nechte alespoň hodinu odležet, klidně přes noc v lednici.
+description: Tenké a vláčné francouzské palačinky voní po hnědém másle. Cukru je v těstě jen trochu a na slanou verzi ho můžete vynechat. Těsto nechte alespoň hodinu odležet, klidně přes noc v lednici.
 featured: false
 cuisine: Francouzská
 image: ../../../assets/recipes/crepes.jpg
-imageAlt: Tenké zlatavé palačinky složené na čtvrtiny na bílém talíři s jogurtem, plátky mandlí a jahodou
+imageAlt: Na bílém talíři leží tenké zlatavé palačinky složené na čtvrtiny. Zdobí je jogurt, mandlové lupínky a jahoda.
 imageCredit:
   author: Svitlana
   license: Unsplash License
@@ -35,7 +35,7 @@ directions:
   - title: Připravte mléko s hnědým máslem
     steps:
       - V rendlíku na středním ohni rozpusťte {35 g másla}. Nechte ho {timer:3-4m} pěnit a občas rendlíkem zakružte. Rendlík odstavte, jakmile pěna opadne, částečky na dně světle zhnědnou a máslo zavoní po oříšcích.
-      - Do odstaveného rendlíku opatrně vlijte {500 ml plnotučného mléka}. Směs při tom bude prskat.
+      - Do odstaveného rendlíku opatrně přilijte {500 ml plnotučného mléka}. Pozor, směs bude prskat.
       - Vraťte rendlík na mírný oheň. Při míchání uvolněte ode dna zhnědlé částečky a mléko zahřejte, až bude na dotek vlažné (35–40 °C). Máslo se drží na hladině, proto směs před každým přilitím promíchejte.
       - tip: Ve vlažném mléce se máslo rozptýlí v drobných kapkách. Kdybyste rozpuštěné máslo přilili rovnou ke studenému mléku a vejcím, ztuhlo by a vločky by zůstaly v sítku.
   - title: Umíchejte těsto
@@ -44,7 +44,7 @@ directions:
       - V odměrce rozšlehejte {3 vejce}, až se bílky spojí se žloutky. Vlijte je do důlku.
       - Metlou míchejte od středu a postupně přibírejte mouku z okrajů důlku. Jak směs houstne, přilijte cca {150 ml} mléka s hnědým máslem. Až zapracujete všechnu mouku, šlehejte ještě {timer:1m}. Těsto má být hladké a konzistencí připomínat hustý jogurt.
       - tip: Hrudky se metlou snáz rozmíchají v hustém těstě. Další mléko přilévejte, až bude těsto hladké.
-      - Zbylé mléko s máslem vmíchejte ve třech dávkách. Těsto pokaždé rozmíchejte dohladka, než přilijete další dávku. Metlou jen míchejte, aby se těsto nenapěnilo.
+      - Zbylé mléko s máslem vmíchejte ve třech dávkách. Než přilijete další dávku, rozmíchejte těsto dohladka. Míchejte zvolna, aby se těsto nenapěnilo.
       - Těsto přeceďte přes jemné sítko do odměrky nebo do nádoby s víkem. V sítku by mělo zůstat jen pár vloček.
   - title: Nechte těsto odležet
     steps:
@@ -61,7 +61,7 @@ directions:
       - tip: První palačinka je na zkoušku. Jestli těsto tuhne dřív, než ho stihnete rozlít po dně, je pánev příliš horká nebo těsto příliš husté. Pokud palačinka zůstává bledá i po minutě, zesilte ohřev.
       - Smažte {timer:45-60s}. Povrch zmatní, tenký okraj zkřehne a začne se odchlipovat od pánve. Zespodu palačinka místy zezlátne.
       - Obracečkou uvolněte okraj, palačinku obraťte a smažte ještě {timer:15-20s}, aby druhá strana zpevnila.
-      - Hotové palačinky rovnejte na talíř a přikrývejte čistou utěrkou, aby zůstaly teplé a vláčné. Při podávání nechte zlatavější stranu venku. Je to ta, která se smažila jako první.
+      - Hotové palačinky skládejte na talíř a přikrývejte čistou utěrkou, aby zůstaly teplé a vláčné. Při podávání je složte zlatavější stranou ven. Je to ta, kterou jste smažili jako první.
       - tip: Na pánev o průměru 24–26 cm počítejte s 50–55 ml těsta, na pánev o průměru 20–22 cm s 35–40 ml.
 ---
 

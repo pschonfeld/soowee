@@ -1,6 +1,6 @@
 ---
 title: Těstoviny Marry Me Chicken
-description: Moderní italsko-americká bistro klasika. Opečená kuřecí stehna se dodusí v omáčce ze zredukovaného vývaru, smetany a sýra Parmigiano Reggiano, kterou oživí sušená rajčata. Vše se promíchá s tagliatelle.
+description: Opečená kuřecí stehna se dodusí ve smetanové omáčce s vývarem, sušenými rajčaty a sýrem Parmigiano Reggiano. Nakonec do ní přímo v pánvi vmícháte vaječné tagliatelle.
 cuisine: Italsko-americká
 image: ../../../assets/recipes/marry-me-chicken-pasta.jpg
 imageAlt: Tagliatelle s kuřecím masem v krémové omáčce, posypané petrželkou a strouhaným sýrem Parmigiano Reggiano, v šedé skvrnité misce na bílém mramoru
@@ -41,56 +41,56 @@ ingredients:
 equipment:
   - { name: Široká pánev s vyšším okrajem, note: "nerezová nebo litinová, ⌀ 28–30 cm" }
   - { name: Hrnec, note: "4 l" }
-  - Zapichovací teploměr
+  - Vpichový teploměr
 directions:
   - title: Připravte suroviny
     steps:
-      - V hrnci přiveďte k varu {3 L vody} a osolte ji {30 g mořské soli}. Až dokončíte omáčku, bude voda na těstoviny připravená.
-      - Osušte {kuřecí stehna|kuřecích stehen} papírovou kuchyňskou utěrkou, nakrájejte je na kousky velké 3–4 cm, osolte {4 g mořské soli} a opepřete {černým pepřem|černý pepř}.
-      - Nastrouhejte {80 g Parmigiano Reggiano} a {20 g} odložte k podávání.
-      - Najemno nasekejte {česnek|stroužek česneku}. {Sušená rajčata|sušených rajčat} scezte a nakrájejte na proužky, olej z nich si uschovejte.
+      - Na těstoviny přiveďte v hrnci k varu {3 L vody} a osolte ji {30 g mořské soli}. Voda tak bude připravená, až budete dokončovat omáčku.
+      - "{Kuřecí stehna|kuřecích stehen} osušte papírovou kuchyňskou utěrkou a nakrájejte na kousky velké 3–4 cm. Osolte je {4 g mořské soli} a dochuťte {černým pepřem|černý pepř}."
+      - Nastrouhejte {80 g Parmigiano Reggiano} a {20 g} si nechte na posypání.
+      - "{Česnek|stroužek česneku} nasekejte najemno. Slijte {sušená rajčata|sušených rajčat} a nakrájejte je na proužky. Olej si nechte na přípravu omáčky a k podávání."
   - title: Opečte kuře
     steps:
-      - V široké pánvi na silném ohni rozehřejte {1 tbsp olivového oleje}, až se na hladině zavlní.
-      - Polovinu kousků masa vložte do pánve v jedné vrstvě a nechte je 2 minuty bez hnutí. Pak je obraťte a opékejte {timer:2m}, až bude povrch sytě zlatohnědý. Uvnitř ještě nemusí být propečené.
-      - tip: Maso opékejte ve dvou dávkách. V přeplněné pánvi se dusí a šedne. Připečeniny na dně pánve jsou základem omáčky.
+      - V široké pánvi na silném ohni rozehřejte {1 tbsp olivového oleje}. Jakmile se hladina oleje zavlní, můžete začít opékat maso.
+      - Polovinu masa rozložte do pánve v jedné vrstvě. Nechte ho 2 minuty opékat bez míchání. Pak kousky obraťte a opékejte ještě {timer:2m} dozlatova. Uvnitř ještě nemusí být hotové.
+      - tip: Když dáte do pánve příliš mnoho masa najednou, začne se dusit a zešedne. Přípečky na dně pánve dodají omáčce chuť.
       - Maso přendejte na talíř, do pánve přidejte {1 tbsp olivového oleje} a stejným způsobem opečte zbytek.
   - title: Připravte omáčku
     steps:
       - Zmírněte ohřev na střední. V pánvi rozpusťte {30 g másla}, přidejte {česnek|stroužek česneku}, {sušený tymián nebo oregano|sušeného tymiánu nebo oregana} a {chilli vločky|chilli vloček}. Míchejte 30–40 sekund, až se směs rozvoní. Česnek nesmí zhnědnout.
       - Přidejte {sušená rajčata|sušených rajčat} a {2 tsp oleje ze sušených rajčat}. Míchejte {timer:1m}.
-      - Přilijte {150 ml kuřecího vývaru} a seškrábněte ode dna připečeniny. Na prudkém varu ho vařte {timer:3-4m}, až se zredukuje zhruba o třetinu.
-      - tip: Použijete-li vývar z kostky, rozpusťte ji ve dvojnásobném množství vody, než udává obal. Redukcí se sůl zakoncentruje, další přidají rajčata i sýr, proto omáčku zatím nesolte.
-      - Vmíchejte {250 ml smetany ke šlehání} a {1 tsp dijonské hořčice}. Omáčku opět přiveďte k mírnému bublání.
+      - Přilijte {150 ml kuřecího vývaru} a vařečkou uvolněte ze dna pánve přípečky. Vývar nechte {timer:3-4m} prudce vařit, až se ho zhruba třetina odpaří.
+      - tip: Vývar z kostky připravte s dvojnásobným množstvím vody oproti návodu na obalu. Jak se voda odpařuje, vývar je čím dál slanější. Sůl obsahují i rajčata a sýr, proto zatím omáčku nesolte.
+      - Vmíchejte {250 ml smetany ke šlehání} a {1 tsp dijonské hořčice}. Omáčku znovu přiveďte k mírnému varu.
   - title: Dokončete kuře a uvařte těstoviny
     steps:
-      - Vraťte do omáčky maso i se šťávou z talíře a jemně vařte {simmer:5m}. Omáčka má lžíci tence obalit. Teploměr zapíchnutý doprostřed největšího kousku má ukázat nejméně 80 °C.
+      - Do omáčky vraťte maso i se šťávou z talíře a nechte {simmer:5m} zvolna probublávat. Omáčka by měla na lžíci zanechat tenkou vrstvu. Uprostřed největšího kousku masa by měl teploměr ukázat alespoň 80 °C.
       - tip: Omáčka má jen líně probublávat. Při prudkém varu by se smetana mohla srazit. Stehna přitom zůstanou šťavnatá i výrazně nad 74 °C, což je teplota, při které je maso bezpečné.
-      - Mezitím v osolené vroucí vodě uvařte {250 g vaječných tagliatelle}, o 1–2 minuty méně, než udává obal, aby byly hotové spolu s omáčkou.
-      - Zmírněte ohřev na nejnižší stupeň. Zbylý {Parmigiano Reggiano} vmíchávejte po hrstech, každou nechte rozpustit, než přidáte další. Omáčka má být hladká a lesklá.
+      - Mezitím vložte do vroucí osolené vody {250 g vaječných tagliatelle}. Vařte je o 1–2 minuty méně, než uvádí návod na obalu. V omáčce se dovaří.
+      - Stáhněte ohřev na nejnižší stupeň. Zbylý sýr {Parmigiano Reggiano} vmíchejte po hrstech. Než přidáte další hrst, nechte sýr vždy rozpustit. Hotová omáčka má být hladká a lesklá.
       - tip: Je-li omáčka zrnitá nebo se z ní odděluje tuk, je příliš horká. Stáhněte ji z ohně a vmíchejte trochu vody z těstovin.
       - Přidejte {baby špenát|baby špenátu} a 30–60 sekund míchejte, až zavadne.
   - title: Promíchejte a podávejte
     steps:
-      - Odlijte {200 ml} vody z těstovin a těstoviny scezte.
-      - Přendejte je do pánve a 1–2 minuty je na mírném ohni promíchávejte. Po troškách přilévejte vodu z těstovin, až omáčka těstoviny hladce obalí a při zakroužení pánví volně plyne.
+      - Než těstoviny scedíte, dejte si stranou {200 ml} vody z vaření.
+      - Těstoviny přendejte do pánve a na mírném ohni je 1–2 minuty promíchávejte s omáčkou. Po troškách přilévejte vodu z těstovin. Omáčka by měla těstoviny rovnoměrně obalit a při naklonění pánve pomalu stékat ke kraji.
       - Pánev stáhněte z ohně a vmíchejte {15 g másla}.
-      - Dochuťte {solí|mořské soli}, {černým pepřem|černý pepř} a, je-li omáčka příliš těžká, pár kapkami {citronové šťávy|citronová šťáva}.
-      - tip: Omáčka chládnutím houstne, proto ji nechte o trochu řidší, než ji chcete mít na talíři.
-      - Těstoviny nandejte do hnízd na nahřáté talíře a navrch rozložte kousky masa. Na závěr přidejte {20 g} odloženého {Parmigiano Reggiano}, {1 tsp oleje ze sušených rajčat} a další {černý pepř}.
+      - Dochuťte {solí|mořské soli} a {černým pepřem|černý pepř}. Pokud se vám omáčka zdá příliš těžká, přidejte pár kapek {citronové šťávy|citronová šťáva}.
+      - tip: Omáčka při chladnutí houstne. V pánvi ji proto nechte o trochu řidší, než ji chcete mít na talíři.
+      - Na nahřátých talířích stočte těstoviny do hnízd a navrch rozložte maso. Posypte je {20 g} odloženého {sýra Parmigiano Reggiano|Parmigiano Reggiano}. Odměřte {1 tsp oleje ze sušených rajčat}, těstoviny jím pokapejte a navrch čerstvě namelte {černý pepř}.
 ---
 
 ## Poznámky šéfkuchaře
 
-- **Skladování:** Hotové jídlo vydrží v lednici 2 dny. Ohřívejte ho zvolna na pánvi s troškou vody a průběžně míchejte. Nikdy ho nepřiveďte k varu, omáčka by se srazila.
-- **Obměny:** Lze použít i kuřecí prsa, ta ale dřív vyschnou, proto je vařte, jen dokud teploměr uprostřed neukáže 74 °C. S lososem vynechte hořčici a vařte ho jen do zmatnění. S krevetami nedávejte sýr do omáčky a nastrouhejte ho až u stolu. Na vegetariánskou verzi použijte opečené žampiony, opražené piniové oříšky a zeleninový vývar. Čerstvý špenát můžete nahradit 120 g mraženého listového špenátu, rozmraženého a dobře vymačkaného.
-- **Podávání:** Výborně se hodí i k nokům, omáčku k nim udělejte o něco řidší.
+- **Skladování:** V lednici vydrží těstoviny s omáčkou 2 dny. Na pánvi je podlijte trochou vody a za občasného míchání zvolna prohřejte. Omáčka by se při varu mohla srazit.
+- **Obměny:** Kuřecí prsa se snadněji vysuší. Vařte je jen do chvíle, kdy teploměr uprostřed masa ukáže 74 °C. Pokud místo kuřete použijete lososa, vynechte hořčici. Rybu vařte jen tak dlouho, až maso přestane být průsvitné. S krevetami nedávejte sýr do omáčky a nastrouhejte ho až u stolu. Na vegetariánskou verzi použijte opečené žampiony, opražené piniové oříšky a zeleninový vývar. Čerstvý špenát můžete nahradit 120 g mraženého listového špenátu, rozmraženého a dobře vymačkaného.
+- **Podávání:** Omáčka se hodí i k nokům. V tom případě ji nechte o něco řidší.
 
 ## Alergeny
 
 - **Lepek:** vaječné tagliatelle. Použijte těstoviny bez lepku.
 - **Vejce:** vaječné tagliatelle.
 - **Mléko:** máslo, smetana, Parmigiano Reggiano.
-- **Celer:** může být v kuřecím vývaru; zkontrolujte složení na obalu.
+- **Celer:** může být v kuřecím vývaru. Zkontrolujte složení na obalu.
 - **Hořčice:** dijonská hořčice.
-- **Oxid siřičitý a siřičitany:** mohou být v sušených rajčatech a dijonské hořčici; zkontrolujte složení na obalu.
+- **Oxid siřičitý a siřičitany:** mohou být v sušených rajčatech a dijonské hořčici. Zkontrolujte složení na obalu.

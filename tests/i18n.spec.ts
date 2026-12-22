@@ -35,7 +35,7 @@ test('Czech nouns follow the number when the recipe is scaled', async ({ page })
   await expect(page.locator('.meta [data-yield]')).toHaveText('4 porce');
   await expect(page.getByText('½ lžičky')).toHaveCount(2); // the list and the step
 
-  const up = page.getByRole('button', { name: 'Více' });
+  const up = page.getByRole('button', { name: 'Zvýšit počet porcí' });
   await up.click(); // 1½×
   await expect(eggs).toContainText(/^4½\s*vejce/);
   await up.click(); // 2×

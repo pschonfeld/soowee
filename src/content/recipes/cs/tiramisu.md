@@ -1,11 +1,11 @@
 ---
 title: Tiramisu
-description: Klasický italský dezert bez pečení z piškotů Savoiardi namočených v kávě, vzdušného krému z mascarpone, kakaa a trochy strouhané hořké čokolády. Připravte ho den předem, přes noc musí v lednici ztuhnout.
+description: V klasickém italském tiramisu se střídají piškoty Savoiardi namočené v kávě s nadýchaným krémem z mascarpone. Kromě kakaa přijde mezi vrstvy i trocha nastrouhané hořké čokolády. Tiramisu připravte den předem, aby přes noc v lednici ztuhlo.
 featured: false
 cuisine: Italská
 byline: Upraveno podle Vincenzo’s Plate
 image: ../../../assets/recipes/tiramisu.jpg
-imageAlt: Kousek tiramisu posypaný kakaem a čokoládovými hoblinkami, vedle vidličky
+imageAlt: Porce tiramisu s kakaem a čokoládovými hoblinkami. Vedle leží vidlička.
 imageCredit:
   author: Jay
   license: Unsplash License
@@ -43,36 +43,36 @@ equipment:
 directions:
   - title: Připravte kávu
     steps:
-      - Uvařte {400 ml silné kávy nebo espressa}, nalijte ji do mělké misky a nechte ji úplně vychladnout, než připravíte krém.
+      - Uvařte {400 ml silné kávy nebo espressa}. Kávu přelijte do mělké misky a nechte ji úplně vychladnout. Mezitím připravte krém.
   - title: Připravte krém
     steps:
-      - Oddělte {6 vajec}. Bílky dejte do jedné velké čisté mísy a žloutky do druhé.
-      - K bílkům přidejte špetku {soli|sůl} a šlehejte, až vznikne lesklý hustý sníh. Když zvednete metly, špička sněhu se udrží a jen se ohne (měkký sníh). Sníh nesmí být suchý ani zrnitý, proto ho nepřešlehejte.
-      - tip: Šlehejte nejdřív bílky. Stejné metly pak můžete bez mytí použít na žloutky. V opačném pořadí by se bílky kvůli stopě žloutkového tuku na metlách nevyšlehaly.
-      - Do žloutků přisypte {6 tbsp cukru} a šlehejte je {timer:4-5m}, až budou světlé, husté a krémové. Mezi prsty už nesmíte cítit zrnka cukru a hmota má z metel stékat v souvislé stuze, která na hladině chvíli zůstane.
-      - Přidejte {750 g mascarpone} rovnou z lednice a na nízké otáčky ho zašlehejte jen do hladka.
-      - tip: Jakmile je mascarpone hladké, šlehač vypněte. Přešlehané mascarpone zhrudkovatí a může se srazit.
-      - Do krému zamíchejte velkou lžíci sněhu z bílků, aby se krém uvolnil, pak zbylý sníh zlehka vmíchejte ve dvou dávkách. Stěrkou zařízněte středem až ke dnu mísy, krém přeložte přes sníh a mísu po každém tahu pootočte. Pokračujte, až v krému nezůstanou žádné pruhy.
-  - title: Poskládejte tiramisu
+      - Rozklepněte {6 vajec} a oddělte bílky od žloutků. Bílky dejte do velké čisté mísy, žloutky do druhé.
+      - K bílkům přidejte špetku {soli|sůl} a ušlehejte z nich lesklý, ale ještě měkký sníh. Když zvednete metly, špička sněhu by se měla na konci lehce ohnout. Dál už nešlehejte, sníh by byl suchý a zrnitý.
+      - tip: Začněte bílky. Stejné metly pak můžete bez mytí použít na žloutky. Kdybyste postupovali obráceně, i trocha žloutku na metlách by vám mohla ztížit šlehání sněhu.
+      - Ke žloutkům přisypte {6 tbsp cukru} a šlehejte {timer:4-5m}, až směs zesvětlá a zhoustne. Mezi prsty už byste neměli cítit zrnka cukru. Když zvednete metly, směs z nich stéká v široké stuze, která na hladině chvíli drží tvar.
+      - Přidejte {750 g mascarpone} přímo z lednice. Na nízké otáčky šlehejte jen tak dlouho, až bude krém hladký.
+      - tip: Při dlouhém šlehání se v mascarpone začnou tvořit hrudky a krém se může srazit.
+      - Do krému vmíchejte vrchovatou lžíci sněhu, abyste ho odlehčili. Zbytek sněhu zlehka zapracujte ve dvou dávkách. Stěrkou vždy zajeďte středem mísy až ke dnu, naberte krém a přeložte ho přes sníh. Po každém tahu mísu pootočte. Jakmile zmizí poslední bílé proužky, přestaňte míchat.
+  - title: Navrstvěte tiramisu
     steps:
-      - Namáčejte {18 piškotů Savoiardi} po jednom ve vychladlé {kávě|silné kávy nebo espressa}, z každé strany 1–2 sekundy, a rovnou je skládejte těsně vedle sebe do mísy v jedné vrstvě. Uprostřed mají zůstat ještě pevné, přes noc změknou.
-      - tip: Polovinu piškotů rozložte těsně vedle sebe do jedné vrstvy a podle potřeby je zkraťte.
-      - Na piškoty rozetřete polovinu krému a uhlaďte ho až ke stěnám mísy.
+      - Postupně namočte {18 piškotů Savoiardi} do vychladlé {kávy|silné kávy nebo espressa}. Z každé strany stačí 1–2 sekundy. Piškoty skládejte v jedné vrstvě těsně vedle sebe. Uprostřed by měly zůstat pevné, přes noc změknou.
+      - tip: Pokud se vám do mísy nevejde celá polovina piškotů, podle potřeby je zkraťte.
+      - Na piškoty rozetřete polovinu krému až ke stěnám mísy a povrch uhlaďte.
       - Krém poprašte přes jemné sítko tenkou rovnoměrnou vrstvou {kakaa|kakao} a nastrouhejte na něj {10 g hořké čokolády}.
-      - Zbývající {18 piškotů Savoiardi} namočte stejným způsobem do {kávy|silné kávy nebo espressa}, položte je navrch a rozetřete zbytek krému. Povrch uhlaďte.
+      - Stejným způsobem namočte do {kávy|silné kávy nebo espressa} i zbývající {18 piškotů Savoiardi}. Naskládejte je na krém, potřete zbytkem krému a povrch uhlaďte.
       - Povrch poprašte rovnoměrnou vrstvou {kakaa|kakao}.
   - title: Vychlaďte a podávejte
     steps:
-      - Zakryjte a dejte přes noc do lednice, alespoň na {chill:8h}. Nejlépe chutná po 1–2 dnech.
-      - Těsně před podáváním povrch poprašte ještě trochou {kakaa|kakao}. Nakrájejte na porce a podávejte dobře vychlazené.
-      - tip: Kakao na povrchu přes noc tmavne, protože nasává vlhkost z krému. Čerstvé poprášení vrátí barvu i suchou hořkost.
+      - Mísu zakryjte a tiramisu nechte přes noc v lednici, alespoň {chill:8h}. Nejlépe chutná po 1–2 dnech.
+      - Těsně před podáváním tiramisu znovu lehce poprašte trochou {kakaa|kakao}. Nakrájejte ho na porce a podávejte dobře vychlazené.
+      - tip: Kakao přes noc zvlhne a ztmavne. Čerstvá vrstva mu vrátí sametový vzhled a dodá dezertu příjemnou hořkost.
       - tip: Vejce jsou v krému syrová. Pokud tiramisu připravujete pro těhotné ženy, seniory, malé děti nebo lidi s oslabenou imunitou, použijte pasterovaná vejce.
 ---
 
 ## Poznámky šéfkuchaře
 
 - **Předem:** Tiramisu potřebuje přes noc v lednici ztuhnout a nejlépe se krájí i chutná po 1–2 dnech. Uchovávejte ho zakryté a snězte do 3 dnů.
-- **Podávání:** Klasicky se k němu podává malá sklenka Vin Santo nebo silné espresso.
+- **Podávání:** K tiramisu se hodí sklenka dezertního vína Vin Santo nebo silné espresso.
 
 ## Alergeny
 
@@ -82,4 +82,4 @@ directions:
 
 ## Zdroj
 
-Upraveno podle [Vincenzo’s Plate: Authentic Tiramisu](https://www.vincenzosplate.com/authentic-tiramisu/). K receptu existuje také [video](https://youtu.be/cj3iwfB0DVA).
+"Upraveno podle receptu [Vincenzo’s Plate: Authentic Tiramisu](https://www.vincenzosplate.com/authentic-tiramisu/). Podívejte se také na [video](https://youtu.be/cj3iwfB0DVA)."
